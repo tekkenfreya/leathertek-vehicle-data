@@ -1,0 +1,6395 @@
+{
+  "MakeByYear": {
+    "1984": [
+      "BMW",
+      "CHEVROLET"
+    ],
+    "1985": [
+      "BMW",
+      "CHEVROLET"
+    ],
+    "1986": [
+      "NISSAN"
+    ],
+    "1987": [
+      "NISSAN"
+    ],
+    "1988": [
+      "ACURA",
+      "NISSAN"
+    ],
+    "1989": [
+      "MAZDA",
+      "NISSAN",
+      "PONTIAC"
+    ],
+    "1990": [
+      "ACURA",
+      "LEXUS",
+      "MAZDA",
+      "NISSAN",
+      "TOYOTA"
+    ],
+    "1991": [
+      "MERCURY",
+      "TOYOTA"
+    ],
+    "1992": [
+      "ACURA",
+      "CHEVROLET",
+      "DODGE",
+      "MITSUBISHI",
+      "VOLKSWAGEN"
+    ],
+    "1993": [
+      "FORD",
+      "LEXUS",
+      "MAZDA",
+      "PONTIAC"
+    ],
+    "1994": [
+      "CHEVROLET",
+      "CHRYSLER",
+      "DODGE",
+      "FORD",
+      "NISSAN"
+    ],
+    "1995": [
+      "BMW",
+      "CHEVROLET",
+      "DODGE",
+      "GMC",
+      "INFINITI",
+      "LINCOLN",
+      "MERCEDES",
+      "MERCURY",
+      "MITSUBISHI",
+      "NISSAN",
+      "PONTIAC",
+      "SATURN",
+      "TOYOTA"
+    ],
+    "1996": [
+      "ACURA",
+      "AM GENERAL",
+      "BMW",
+      "CHEVROLET",
+      "CHRYSLER",
+      "DODGE",
+      "GMC",
+      "MAZDA",
+      "MERCURY",
+      "SATURN",
+      "SUZUKI"
+    ],
+    "1997": [
+      "ACURA",
+      "BUICK",
+      "CADILLAC",
+      "CHEVROLET",
+      "HYUNDAI",
+      "MAZDA",
+      "MERCURY",
+      "OLDSMOBILE",
+      "PLYMOUTH",
+      "PONTIAC"
+    ],
+    "1998": [
+      "AUDI",
+      "CHRYSLER",
+      "DODGE",
+      "FORD",
+      "GEO",
+      "GMC",
+      "ISUZU",
+      "LEXUS",
+      "MERCEDES",
+      "MERCURY",
+      "OLDSMOBILE",
+      "VOLKSWAGEN"
+    ],
+    "1999": [
+      "CADILLAC",
+      "INFINITI",
+      "LANDROVER",
+      "MITSUBISHI",
+      "OLDSMOBILE",
+      "PORSCHE",
+      "SUZUKI",
+      "TOYOTA"
+    ],
+    "2000": [
+      "ACURA",
+      "BUICK",
+      "CHEVROLET",
+      "DODGE",
+      "FORD",
+      "HONDA",
+      "HYUNDAI",
+      "ISUZU",
+      "KIA",
+      "MAZDA",
+      "NISSAN",
+      "PONTIAC",
+      "SATURN",
+      "SUBARU",
+      "TOYOTA"
+    ],
+    "2001": [
+      "CHRYSLER",
+      "DODGE",
+      "MAZDA",
+      "MITSUBISHI",
+      "PONTIAC",
+      "SATURN",
+      "TOYOTA",
+      "VOLKSWAGEN"
+    ],
+    "2002": [
+      "ACURA",
+      "BUICK",
+      "CHEVROLET",
+      "GMC",
+      "ISUZU",
+      "JEEP",
+      "LEXUS",
+      "MERCEDES",
+      "MINI COOPER",
+      "MITSUBISHI",
+      "SATURN"
+    ],
+    "2003": [
+      "CHEVROLET",
+      "FORD",
+      "HONDA",
+      "INFINITI",
+      "ISUZU",
+      "LINCOLN",
+      "MAZDA",
+      "MITSUBISHI",
+      "NISSAN",
+      "PONTIAC",
+      "SATURN",
+      "SUBARU",
+      "SUZUKI",
+      "TOYOTA"
+    ],
+    "2004": [
+      "ACURA",
+      "KIA",
+      "MAZDA",
+      "MITSUBISHI",
+      "SCION",
+      "SUZUKI",
+      "VOLVO"
+    ],
+    "2005": [
+      "ACURA",
+      "BUICK",
+      "CHEVROLET",
+      "CHRYSLER",
+      "DODGE",
+      "FORD",
+      "KIA",
+      "LEXUS",
+      "MINI COOPER",
+      "PONTIAC",
+      "SAAB",
+      "SATURN",
+      "VOLVO"
+    ],
+    "2006": [
+      "BUICK",
+      "ISUZU",
+      "JEEP",
+      "KIA",
+      "LINCOLN",
+      "MAZDA",
+      "MERCURY",
+      "MITSUBISHI",
+      "PONTIAC",
+      "SUBARU",
+      "VOLKSWAGEN",
+      "VOLVO"
+    ],
+    "2007": [
+      "CHEVROLET",
+      "CHRYSLER",
+      "DODGE",
+      "FORD",
+      "HONDA",
+      "HYUNDAI",
+      "ISUZU",
+      "JEEP",
+      "KIA",
+      "MAZDA",
+      "MINI COOPER",
+      "SCION",
+      "TOYOTA"
+    ],
+    "2008": [
+      "DODGE",
+      "MERCURY",
+      "PONTIAC",
+      "SATURN",
+      "SCION",
+      "SMART",
+      "SUZUKI",
+      "VOLVO"
+    ],
+    "2009": [
+      "BUICK",
+      "FORD",
+      "KIA",
+      "NISSAN",
+      "PONTIAC",
+      "VOLKSWAGEN"
+    ],
+    "2010": [
+      "CHRYSLER",
+      "HYUNDAI",
+      "MERCEDES",
+      "SUZUKI"
+    ],
+    "2011": [
+      "CADILLAC",
+      "CHRYSLER",
+      "DODGE",
+      "FORD",
+      "HONDA",
+      "KIA",
+      "LEXUS",
+      "MITSUBISHI",
+      "NISSAN"
+    ],
+    "2012": [
+      "BUICK",
+      "CHEVROLET",
+      "DODGE",
+      "FIAT",
+      "NISSAN",
+      "SCION",
+      "TOYOTA"
+    ],
+    "2013": [
+      "CHEVROLET",
+      "DODGE",
+      "MINI COOPER",
+      "TOYOTA"
+    ],
+    "2014": [
+      "DODGE",
+      "FIAT",
+      "MINI COOPER",
+      "NISSAN",
+      "SUBARU",
+      "TOYOTA"
+    ],
+    "2015": [
+      "DODGE",
+      "FORD",
+      "JEEP",
+      "KIA",
+      "TOYOTA"
+    ],
+    "2016": [
+      "CHEVROLET",
+      "DODGE",
+      "FIAT",
+      "FORD",
+      "JEEP",
+      "KIA",
+      "MAZDA",
+      "NISSAN",
+      "TOYOTA",
+      "VOLKSWAGEN"
+    ],
+    "2017": [
+      "CHEVROLET",
+      "CHRYSLER",
+      "DODGE",
+      "FIAT",
+      "FORD",
+      "HONDA",
+      "HYUNDAI",
+      "INFINITI",
+      "JEEP",
+      "KIA",
+      "MAZDA",
+      "NISSAN",
+      "RAM",
+      "SUBARU",
+      "TOYOTA",
+      "VOLKSWAGEN"
+    ],
+    "2018": [
+      "BUICK",
+      "CHEVROLET",
+      "CHRYSLER",
+      "DODGE",
+      "FORD",
+      "HONDA",
+      "JEEP",
+      "KIA",
+      "MAZDA",
+      "MITSUBISHI",
+      "NISSAN",
+      "SUBARU",
+      "TESLA",
+      "TOYOTA",
+      "VOLKSWAGEN"
+    ],
+    "2019": [
+      "BUICK",
+      "CHEVROLET",
+      "CHRYSLER",
+      "DODGE",
+      "FORD",
+      "HONDA",
+      "HYUNDAI",
+      "JEEP",
+      "KIA",
+      "MAZDA",
+      "MITSUBISHI",
+      "NISSAN",
+      "RAM",
+      "SUBARU",
+      "TESLA",
+      "TOYOTA",
+      "VOLKSWAGEN"
+    ],
+    "2020": [
+      "BUICK",
+      "CHEVROLET",
+      "CHRYSLER",
+      "DODGE",
+      "FORD",
+      "HONDA",
+      "HYUNDAI",
+      "JEEP",
+      "KIA",
+      "MAZDA",
+      "MITSUBISHI",
+      "NISSAN",
+      "RAM",
+      "SUBARU",
+      "TESLA",
+      "TOYOTA",
+      "VOLKSWAGEN"
+    ],
+    "2021": [
+      "BUICK",
+      "CHEVROLET",
+      "CHRYSLER",
+      "DODGE",
+      "FORD",
+      "GMC",
+      "HONDA",
+      "HYUNDAI",
+      "JEEP",
+      "KIA",
+      "MAZDA",
+      "MITSUBISHI",
+      "NISSAN",
+      "RAM",
+      "SUBARU",
+      "TESLA",
+      "TOYOTA",
+      "VOLKSWAGEN"
+    ],
+    "2022": [
+      "ACURA",
+      "BUICK",
+      "CHEVROLET",
+      "CHRYSLER",
+      "DODGE",
+      "FORD",
+      "GMC",
+      "HONDA",
+      "HYUNDAI",
+      "JEEP",
+      "KIA",
+      "MAZDA",
+      "MITSUBISHI",
+      "NISSAN",
+      "RAM",
+      "SUBARU",
+      "TESLA",
+      "TOYOTA",
+      "VOLKSWAGEN"
+    ],
+    "2023": [
+      "BUICK",
+      "CHEVROLET",
+      "CHRYSLER",
+      "DODGE",
+      "FORD",
+      "GMC",
+      "HONDA",
+      "HYUNDAI",
+      "JEEP",
+      "KIA",
+      "MAZDA",
+      "MITSUBISHI",
+      "NISSAN",
+      "POLARIS",
+      "RAM",
+      "SUBARU",
+      "TESLA",
+      "TOYOTA",
+      "VOLKSWAGEN",
+      "VOLVO"
+    ],
+    "2024": [
+      "BUICK",
+      "CHEVROLET",
+      "CHRYSLER",
+      "DODGE",
+      "FORD",
+      "GMC",
+      "HONDA",
+      "HYUNDAI",
+      "JEEP",
+      "KIA",
+      "MAZDA",
+      "MITSUBISHI",
+      "NISSAN",
+      "POLESTAR",
+      "RAM",
+      "SUBARU",
+      "TESLA",
+      "TOYOTA",
+      "VOLKSWAGEN"
+    ],
+    "2025": [
+      "BUICK",
+      "CHEVROLET",
+      "CHRYSLER",
+      "DODGE",
+      "FORD",
+      "GMC",
+      "HONDA",
+      "HYUNDAI",
+      "JEEP",
+      "KIA",
+      "MAZDA",
+      "MITSUBISHI",
+      "NISSAN",
+      "POLESTAR",
+      "RAM",
+      "SUBARU",
+      "TESLA",
+      "TOYOTA",
+      "VOLKSWAGEN"
+    ]
+  },
+  "MakeModel": {
+    "1984": {
+      "BMW": [
+        "3181"
+      ],
+      "CHEVROLET": [
+        "CORVETTE"
+      ]
+    },
+    "1985": {
+      "BMW": [
+        "3181",
+        "3251"
+      ],
+      "CHEVROLET": [
+        "MONTE CARLO"
+      ]
+    },
+    "1986": {
+      "NISSAN": [
+        "300"
+      ]
+    },
+    "1987": {
+      "NISSAN": [
+        "300"
+      ]
+    },
+    "1988": {
+      "NISSAN": [
+        "300"
+      ],
+      "ACURA": [
+        "LEGEND"
+      ]
+    },
+    "1989": {
+      "NISSAN": [
+        "240 SX",
+        "300"
+      ],
+      "MAZDA": [
+        "MPV"
+      ],
+      "PONTIAC": [
+        "FIREBIRD"
+      ]
+    },
+    "1990": {
+      "NISSAN": [
+        "300"
+      ],
+      "ACURA": [
+        "INTEGRA"
+      ],
+      "TOYOTA": [
+        "CELICA",
+        "SUPRA GR"
+      ],
+      "LEXUS": [
+        "LS"
+      ],
+      "MAZDA": [
+        "MIATA"
+      ]
+    },
+    "1991": {
+      "TOYOTA": [
+        "MR2"
+      ],
+      "MERCURY": [
+        "CAPRI"
+      ]
+    },
+    "1992": {
+      "VOLKSWAGEN": [
+        "PASSAT"
+      ],
+      "ACURA": [
+        "VIGOR"
+      ],
+      "CHEVROLET": [
+        "C1500",
+        "CAPRICE"
+      ],
+      "DODGE": [
+        "DAKOTA",
+        "STEALTH"
+      ],
+      "MITSUBISHI": [
+        "3000"
+      ]
+    },
+    "1993": {
+      "PONTIAC": [
+        "GRAND AM"
+      ],
+      "LEXUS": [
+        "ES",
+        "SC"
+      ],
+      "MAZDA": [
+        "MX6",
+        "RX-7"
+      ],
+      "FORD": [
+        "PROBE",
+        "TAURUS"
+      ]
+    },
+    "1994": {
+      "CHEVROLET": [
+        "IMPALA"
+      ],
+      "DODGE": [
+        "RAM"
+      ],
+      "NISSAN": [
+        "QUEST"
+      ],
+      "FORD": [
+        "F-250/350/450/550",
+        "THUNDERBIRD"
+      ],
+      "CHRYSLER": [
+        "LHS"
+      ]
+    },
+    "1995": {
+      "BMW": [
+        "3 SERIES"
+      ],
+      "GMC": [
+        "SONOMA"
+      ],
+      "INFINITI": [
+        "I-30"
+      ],
+      "TOYOTA": [
+        "AVALON",
+        "T-100"
+      ],
+      "SATURN": [
+        "SC-2"
+      ],
+      "PONTIAC": [
+        "SUNFIRE"
+      ],
+      "MITSUBISHI": [
+        "ECLIPSE"
+      ],
+      "MERCURY": [
+        "GRAND MARQUIS"
+      ],
+      "MERCEDES": [
+        "C220",
+        "C280"
+      ],
+      "LINCOLN": [
+        "TOWN CAR"
+      ],
+      "DODGE": [
+        "AVENGER"
+      ],
+      "CHEVROLET": [
+        "C3500",
+        "CAVALIER",
+        "LUMINA",
+        "S10",
+        "T-100"
+      ],
+      "NISSAN": [
+        "200"
+      ]
+    },
+    "1996": {
+      "ACURA": [
+        "CL",
+        "TL"
+      ],
+      "AM GENERAL": [
+        "HUMMER"
+      ],
+      "BMW": [
+        "Z-3"
+      ],
+      "CHEVROLET": [
+        "ASTROVAN"
+      ],
+      "CHRYSLER": [
+        "TOWN & COUNTRY"
+      ],
+      "DODGE": [
+        "CARAVAN"
+      ],
+      "GMC": [
+        "SAFARI VAN"
+      ],
+      "MAZDA": [
+        "MILLENIA"
+      ],
+      "MERCURY": [
+        "MOUNTAINEER",
+        "VILLAGER"
+      ],
+      "SATURN": [
+        "SL-2",
+        "SW-2"
+      ],
+      "SUZUKI": [
+        "SIDEKICK"
+      ]
+    },
+    "1997": {
+      "ACURA": [
+        "SLX"
+      ],
+      "BUICK": [
+        "CENTURY",
+        "LE SABRE"
+      ],
+      "CADILLAC": [
+        "CATERA"
+      ],
+      "CHEVROLET": [
+        "EXPRESS"
+      ],
+      "HYUNDAI": [
+        "TIBURON"
+      ],
+      "MAZDA": [
+        "PROTEGE"
+      ],
+      "MERCURY": [
+        "SABLE"
+      ],
+      "OLDSMOBILE": [
+        "OUTCLASS"
+      ],
+      "PLYMOUTH": [
+        "PROWLER"
+      ],
+      "PONTIAC": [
+        "GRAND PRIX",
+        "TRANS AM"
+      ]
+    },
+    "1998": {
+      "AUDI": [
+        "A4"
+      ],
+      "CHRYSLER": [
+        "CONCORDE"
+      ],
+      "DODGE": [
+        "INTREPID"
+      ],
+      "FORD": [
+        "CONTOUR",
+        "CROWN VICTORIA",
+        "WINDSTAR"
+      ],
+      "GEO": [
+        "PRIZM"
+      ],
+      "GMC": [
+        "JIMMY",
+        "SAFARI"
+      ],
+      "ISUZU": [
+        "HOMBRE",
+        "OASIS"
+      ],
+      "LEXUS": [
+        "GS",
+        "LX",
+        "RX"
+      ],
+      "MERCEDES": [
+        "M320",
+        "M430"
+      ],
+      "MERCURY": [
+        "MYSTIQUE"
+      ],
+      "OLDSMOBILE": [
+        "INTRIGUE"
+      ],
+      "VOLKSWAGEN": [
+        "BEETLE"
+      ]
+    },
+    "1999": {
+      "CADILLAC": [
+        "ESCALADE"
+      ],
+      "INFINITI": [
+        "G-20"
+      ],
+      "LANDROVER": [
+        "DEFENDER 110",
+        "FREELANDER"
+      ],
+      "MITSUBISHI": [
+        "GALANT"
+      ],
+      "OLDSMOBILE": [
+        "ALERO"
+      ],
+      "PORSCHE": [
+        "BOXSTER"
+      ],
+      "SUZUKI": [
+        "VITARA"
+      ],
+      "TOYOTA": [
+        "SOLARA"
+      ]
+    },
+    "2000": {
+      "ACURA": [
+        "NSX"
+      ],
+      "BUICK": [
+        "PARK AVENUE"
+      ],
+      "CHEVROLET": [
+        "VENTURE"
+      ],
+      "DODGE": [
+        "NEON"
+      ],
+      "FORD": [
+        "ESCORT",
+        "EXCURSION",
+        "FOCUS"
+      ],
+      "HONDA": [
+        "S2000"
+      ],
+      "HYUNDAI": [
+        "SONATA"
+      ],
+      "ISUZU": [
+        "MEGALUX",
+        "RODEO",
+        "TROOPER"
+      ],
+      "KIA": [
+        "SEPHIA",
+        "SPECTRA"
+      ],
+      "MAZDA": [
+        "B SERIES"
+      ],
+      "NISSAN": [
+        "XTERRA"
+      ],
+      "PONTIAC": [
+        "BONNEVILLE"
+      ],
+      "SATURN": [
+        "LS",
+        "LW-2"
+      ],
+      "SUBARU": [
+        "LEGACY OUTBACK"
+      ],
+      "TOYOTA": [
+        "ACCESS",
+        "MR2"
+      ]
+    },
+    "2001": {
+      "CHRYSLER": [
+        "PT CRUISER"
+      ],
+      "DODGE": [
+        "STRATUS"
+      ],
+      "MAZDA": [
+        "626",
+        "TRIBUTE"
+      ],
+      "MITSUBISHI": [
+        "MONTERO"
+      ],
+      "PONTIAC": [
+        "AZTEK",
+        "MONTANA"
+      ],
+      "SATURN": [
+        "SC-1"
+      ],
+      "TOYOTA": [
+        "ECHO"
+      ],
+      "VOLKSWAGEN": [
+        "CABRIO"
+      ]
+    },
+    "2002": {
+      "ACURA": [
+        "RSX"
+      ],
+      "BUICK": [
+        "RENDEZVOUS"
+      ],
+      "CHEVROLET": [
+        "AVALANCHE"
+      ],
+      "GMC": [
+        "ENVOY"
+      ],
+      "ISUZU": [
+        "AXIOM"
+      ],
+      "JEEP": [
+        "LIBERTY"
+      ],
+      "LEXUS": [
+        "IS"
+      ],
+      "MERCEDES": [
+        "C230"
+      ],
+      "MINI COOPER": [
+        "HATCHBACK"
+      ],
+      "MITSUBISHI": [
+        "LANCER",
+        "MONTERO SPORT"
+      ],
+      "SATURN": [
+        "L",
+        "VUE"
+      ]
+    },
+    "2003": {
+      "CHEVROLET": [
+        "KODIAK",
+        "SSR"
+      ],
+      "FORD": [
+        "EXPLORER SPORT TRAC"
+      ],
+      "HONDA": [
+        "ELEMENT"
+      ],
+      "INFINITI": [
+        "G-35"
+      ],
+      "ISUZU": [
+        "ASCENDER"
+      ],
+      "LINCOLN": [
+        "NAVIGATOR"
+      ],
+      "MAZDA": [
+        "`6"
+      ],
+      "MITSUBISHI": [
+        "LANCER EVOLUTION"
+      ],
+      "NISSAN": [
+        "350Z"
+      ],
+      "PONTIAC": [
+        "VIBE"
+      ],
+      "SATURN": [
+        "ION"
+      ],
+      "SUBARU": [
+        "BAJA SPORT"
+      ],
+      "SUZUKI": [
+        "GRAND VITARA",
+        "XL7"
+      ],
+      "TOYOTA": [
+        "MATRIX"
+      ]
+    },
+    "2004": {
+      "ACURA": [
+        "NSX"
+      ],
+      "KIA": [
+        "AMANTI"
+      ],
+      "MAZDA": [
+        "RX-8"
+      ],
+      "MITSUBISHI": [
+        "ENDEAVOR"
+      ],
+      "SCION": [
+        "XB"
+      ],
+      "SUZUKI": [
+        "FORENZA"
+      ],
+      "VOLVO": [
+        "S60",
+        "XC90"
+      ]
+    },
+    "2005": {
+      "ACURA": [
+        "TSX"
+      ],
+      "BUICK": [
+        "LA CROSSE",
+        "TERRAZA"
+      ],
+      "CHEVROLET": [
+        "COBALT",
+        "UPLANDER"
+      ],
+      "CHRYSLER": [
+        "300",
+        "CROSSFIRE"
+      ],
+      "DODGE": [
+        "MAGNUM"
+      ],
+      "FORD": [
+        "FIVE HUNDRED",
+        "FREESTAR",
+        "FREESTYLE"
+      ],
+      "KIA": [
+        "SPECTRA 5"
+      ],
+      "LEXUS": [
+        "GX"
+      ],
+      "MINI COOPER": [
+        "CONVERTIBLE"
+      ],
+      "PONTIAC": [
+        "G6",
+        "GTO"
+      ],
+      "SAAB": [
+        "9-2X"
+      ],
+      "SATURN": [
+        "RELAY"
+      ],
+      "VOLVO": [
+        "S60"
+      ]
+    },
+    "2006": {
+      "BUICK": [
+        "LUCERNE"
+      ],
+      "ISUZU": [
+        "I-280",
+        "I-290",
+        "I-370"
+      ],
+      "JEEP": [
+        "COMMANDER"
+      ],
+      "KIA": [
+        "RIO"
+      ],
+      "LINCOLN": [
+        "MARK LT"
+      ],
+      "MAZDA": [
+        "5"
+      ],
+      "MERCURY": [
+        "MILAN"
+      ],
+      "MITSUBISHI": [
+        "RAIDER"
+      ],
+      "PONTIAC": [
+        "SOLSTICE",
+        "TORRENT"
+      ],
+      "SUBARU": [
+        "B9 TRIBECA",
+        "IMPREZA WRX"
+      ],
+      "VOLKSWAGEN": [
+        "RABBIT"
+      ],
+      "VOLVO": [
+        "C70",
+        "S40"
+      ]
+    },
+    "2007": {
+      "CHEVROLET": [
+        "AVEO 5",
+        "HHR PANEL WAGON",
+        "HHR WAGON"
+      ],
+      "CHRYSLER": [
+        "ASPEN"
+      ],
+      "DODGE": [
+        "CALIBER",
+        "NITRO"
+      ],
+      "FORD": [
+        "ECONOLINE",
+        "F-650"
+      ],
+      "HONDA": [
+        "FIT"
+      ],
+      "HYUNDAI": [
+        "AZERA",
+        "ENTOURAGE",
+        "VERACRUZ"
+      ],
+      "ISUZU": [
+        "I-350"
+      ],
+      "JEEP": [
+        "COMPASS",
+        "PATRIOT"
+      ],
+      "KIA": [
+        "RONDO"
+      ],
+      "MAZDA": [
+        "CX7"
+      ],
+      "MINI COOPER": [
+        "CLUBMAN"
+      ],
+      "SCION": [
+        "TC",
+        "XA"
+      ],
+      "TOYOTA": [
+        "FJ CRUISER"
+      ]
+    },
+    "2008": {
+      "DODGE": [
+        "SPRINTER VAN",
+        "VIPER"
+      ],
+      "MERCURY": [
+        "MARINER"
+      ],
+      "PONTIAC": [
+        "G8"
+      ],
+      "SATURN": [
+        "ASTRA",
+        "AURA",
+        "OUTLOOK",
+        "SKY"
+      ],
+      "SCION": [
+        "XD"
+      ],
+      "SMART": [
+        "FORTWO"
+      ],
+      "SUZUKI": [
+        "SX4"
+      ],
+      "VOLVO": [
+        "C30",
+        "CX70",
+        "V70"
+      ]
+    },
+    "2009": {
+      "BUICK": [
+        "ENCLAVE"
+      ],
+      "FORD": [
+        "E-150 / E-250 / E-350 / E-450",
+        "FLEX"
+      ],
+      "KIA": [
+        "BORREGO"
+      ],
+      "NISSAN": [
+        "CUBE"
+      ],
+      "PONTIAC": [
+        "G3"
+      ],
+      "VOLKSWAGEN": [
+        "RIOUTAN"
+      ]
+    },
+    "2010": {
+      "HYUNDAI": [
+        "GENESIS"
+      ],
+      "MERCEDES": [
+        "SPRINTER"
+      ],
+      "SUZUKI": [
+        "EQUATOR",
+        "KIZASHI"
+      ],
+      "CHRYSLER": [
+        "SEBRING"
+      ]
+    },
+    "2011": {
+      "DODGE": [
+        "JOURNEY"
+      ],
+      "CADILLAC": [
+        "CTS"
+      ],
+      "CHRYSLER": [
+        "200"
+      ],
+      "FORD": [
+        "FIESTA"
+      ],
+      "HONDA": [
+        "CR-Z HYBRID"
+      ],
+      "KIA": [
+        "FORTE 5"
+      ],
+      "LEXUS": [
+        "CT"
+      ],
+      "MITSUBISHI": [
+        "LANCER SPORTBACK"
+      ],
+      "NISSAN": [
+        "JUKE"
+      ]
+    },
+    "2012": {
+      "DODGE": [
+        "DURANGO",
+        "GRAND CARAVAN",
+        "JOURNEY"
+      ],
+      "BUICK": [
+        "VERANO"
+      ],
+      "CHEVROLET": [
+        "CAPTIVA",
+        "CRUZE",
+        "SONIC"
+      ],
+      "FIAT": [
+        "500"
+      ],
+      "NISSAN": [
+        "NV200"
+      ],
+      "SCION": [
+        "IQ"
+      ],
+      "TOYOTA": [
+        "PRIUS C",
+        "PRIUS V"
+      ]
+    },
+    "2013": {
+      "DODGE": [
+        "DART",
+        "DURANGO",
+        "JOURNEY"
+      ],
+      "MINI COOPER": [
+        "COUNTRYMAN",
+        "PACEMAN"
+      ],
+      "TOYOTA": [
+        "FR-S"
+      ],
+      "CHEVROLET": [
+        "SPARK"
+      ]
+    },
+    "2014": {
+      "DODGE": [
+        "DURANGO",
+        "JOURNEY"
+      ],
+      "FIAT": [
+        "500L"
+      ],
+      "MINI COOPER": [
+        "HARDTOP"
+      ],
+      "NISSAN": [
+        "NOTE"
+      ],
+      "SUBARU": [
+        "BRZ",
+        "XV CROSSTREK"
+      ],
+      "TOYOTA": [
+        "TUNDRA"
+      ]
+    },
+    "2015": {
+      "FORD": [
+        "EDGE"
+      ],
+      "DODGE": [
+        "CHALLENGER",
+        "CHARGER",
+        "DURANGO",
+        "JOURNEY"
+      ],
+      "JEEP": [
+        "RENEGADE"
+      ],
+      "KIA": [
+        "SEDONA"
+      ],
+      "TOYOTA": [
+        "TUNDRA"
+      ]
+    },
+    "2016": {
+      "FORD": [
+        "EDGE"
+      ],
+      "DODGE": [
+        "CHALLENGER",
+        "CHARGER",
+        "DURANGO",
+        "JOURNEY"
+      ],
+      "CHEVROLET": [
+        "CAMARO",
+        "CITY EXPRESS",
+        "MALIBU",
+        "MALIBU (NEW BODY)`"
+      ],
+      "JEEP": [
+        "RENEGADE"
+      ],
+      "MAZDA": [
+        "CX3",
+        "CX9",
+        "MIATA MX5"
+      ],
+      "TOYOTA": [
+        "COROLLA IM",
+        "HILUX",
+        "SCION IA",
+        "SCION IM",
+        "TACOMA",
+        "TUNDRA"
+      ],
+      "KIA": [
+        "SEDONA"
+      ],
+      "NISSAN": [
+        "TITAN"
+      ],
+      "FIAT": [
+        "500X"
+      ],
+      "VOLKSWAGEN": [
+        "GOLF SPORTWAGEN"
+      ]
+    },
+    "2017": {
+      "FORD": [
+        "C-MAX",
+        "EDGE",
+        "FUSION"
+      ],
+      "DODGE": [
+        "CHALLENGER",
+        "CHARGER",
+        "DURANGO",
+        "JOURNEY"
+      ],
+      "CHEVROLET": [
+        "BOLT EV",
+        "CAMARO",
+        "MALIBU"
+      ],
+      "JEEP": [
+        "RENEGADE"
+      ],
+      "CHRYSLER": [
+        "200",
+        "PACIFICA"
+      ],
+      "RAM": [
+        "1500/2500/3500"
+      ],
+      "HONDA": [
+        "RIDGELINE"
+      ],
+      "SUBARU": [
+        "IMPREZA"
+      ],
+      "MAZDA": [
+        "CX3",
+        "CX9",
+        "MIATA MX5"
+      ],
+      "TOYOTA": [
+        "86",
+        "TACOMA",
+        "TUNDRA",
+        "YARIS"
+      ],
+      "KIA": [
+        "SEDONA"
+      ],
+      "NISSAN": [
+        "ARMADA",
+        "ROGUE SPORT",
+        "TITAN",
+        "TITAN XD",
+        "VERSA NOTE"
+      ],
+      "FIAT": [
+        "124 SPYDER"
+      ],
+      "HYUNDAI": [
+        "IONIQ HYBRID"
+      ],
+      "INFINITI": [
+        "QX30"
+      ],
+      "VOLKSWAGEN": [
+        "E-GOLF"
+      ]
+    },
+    "2018": {
+      "FORD": [
+        "ECOSPORT",
+        "EDGE",
+        "EXPEDITION",
+        "FUSION"
+      ],
+      "DODGE": [
+        "CHALLENGER",
+        "CHARGER",
+        "DURANGO",
+        "JOURNEY"
+      ],
+      "CHEVROLET": [
+        "CAMARO",
+        "EQUINOX",
+        "MALIBU",
+        "TRAVERSE",
+        "VOLT"
+      ],
+      "JEEP": [
+        "CHEROKEE",
+        "COMPASS",
+        "RENEGADE"
+      ],
+      "CHRYSLER": [
+        "PACIFICA"
+      ],
+      "MITSUBISHI": [
+        "ECLIPSE CROSS"
+      ],
+      "HONDA": [
+        "ODYSSEY",
+        "RIDGELINE"
+      ],
+      "SUBARU": [
+        "IMPREZA"
+      ],
+      "TESLA": [
+        "MODEL 3"
+      ],
+      "MAZDA": [
+        "6",
+        "CX3",
+        "CX9",
+        "MIATA MX5"
+      ],
+      "TOYOTA": [
+        "C-HR",
+        "TACOMA",
+        "TUNDRA"
+      ],
+      "KIA": [
+        "SEDONA",
+        "STINGER"
+      ],
+      "BUICK": [
+        "ENVISON",
+        "REGAL SPORTBACK",
+        "REGAL TOUR X"
+      ],
+      "VOLKSWAGEN": [
+        "ATLAS",
+        "TIGUAN"
+      ],
+      "NISSAN": [
+        "ARMADA",
+        "LEAF",
+        "MAXIMA",
+        "ROGUE SPORT",
+        "TITAN"
+      ]
+    },
+    "2019": {
+      "FORD": [
+        "ECOSPORT",
+        "EDGE",
+        "EXPEDITION",
+        "FUSION",
+        "RANGER"
+      ],
+      "DODGE": [
+        "CHALLENGER",
+        "CHARGER",
+        "DURANGO",
+        "JOURNEY"
+      ],
+      "CHEVROLET": [
+        "BLAZER",
+        "CAMARO",
+        "EQUINOX",
+        "MALIBU",
+        "TRAVERSE",
+        "TRAX",
+        "VOLT"
+      ],
+      "JEEP": [
+        "CHEROKEE",
+        "COMPASS",
+        "RENEGADE"
+      ],
+      "CHRYSLER": [
+        "PACIFICA"
+      ],
+      "RAM": [
+        "1500 DT",
+        "2500",
+        "2500/3500"
+      ],
+      "MITSUBISHI": [
+        "ECLIPSE CROSS"
+      ],
+      "HONDA": [
+        "CLARITY",
+        "INSIGHT",
+        "ODYSSEY",
+        "PASSPORT",
+        "RIDGELINE"
+      ],
+      "HYUNDAI": [
+        "VELOSTER"
+      ],
+      "SUBARU": [
+        "ASCENT",
+        "IMPREZA"
+      ],
+      "TESLA": [
+        "MODEL 3"
+      ],
+      "MAZDA": [
+        "3",
+        "6",
+        "CX3",
+        "CX9",
+        "MIATA MX5"
+      ],
+      "TOYOTA": [
+        "RAV4",
+        "TACOMA",
+        "TUNDRA"
+      ],
+      "KIA": [
+        "FORTE",
+        "OPTIMA",
+        "SEDONA",
+        "STINGER"
+      ],
+      "BUICK": [
+        "ENCORE",
+        "REGAL SPORTBACK"
+      ],
+      "VOLKSWAGEN": [
+        "ATLAS",
+        "JETTA",
+        "TIGUAN"
+      ],
+      "NISSAN": [
+        "ALTIMA",
+        "ARMADA",
+        "LEAF",
+        "MAXIMA",
+        "MURANO",
+        "ROGUE SPORT",
+        "TITAN"
+      ]
+    },
+    "2020": {
+      "FORD": [
+        "ECOSPORT",
+        "EDGE",
+        "EXPEDITION",
+        "FUSION",
+        "RANGER"
+      ],
+      "DODGE": [
+        "CHALLENGER",
+        "CHARGER",
+        "DURANGO",
+        "JOURNEY"
+      ],
+      "CHEVROLET": [
+        "BLAZER",
+        "CAMARO",
+        "EQUINOX",
+        "MALIBU",
+        "TRAVERSE",
+        "TRAX"
+      ],
+      "JEEP": [
+        "CHEROKEE",
+        "COMPASS",
+        "GLADIATOR",
+        "RENEGADE"
+      ],
+      "CHRYSLER": [
+        "PACIFICA",
+        "VOYAGER"
+      ],
+      "MITSUBISHI": [
+        "ECLIPSE CROSS",
+        "OUTLANDER SPORT"
+      ],
+      "RAM": [
+        "1500 DT",
+        "2500",
+        "2500/3500"
+      ],
+      "HONDA": [
+        "INSIGHT",
+        "ODYSSEY",
+        "PASSPORT",
+        "RIDGELINE"
+      ],
+      "HYUNDAI": [
+        "VENUE"
+      ],
+      "SUBARU": [
+        "ASCENT",
+        "IMPREZA",
+        "LEGACY",
+        "OUTBACK"
+      ],
+      "TESLA": [
+        "MODEL 3",
+        "MODEL Y"
+      ],
+      "MAZDA": [
+        "3",
+        "6",
+        "CX3",
+        "CX30",
+        "CX9",
+        "MIATA MX5"
+      ],
+      "TOYOTA": [
+        "COROLLA",
+        "HIGHLANDER",
+        "RAV4",
+        "TACOMA",
+        "TUNDRA"
+      ],
+      "KIA": [
+        "FORTE",
+        "OPTIMA",
+        "SEDONA",
+        "SOUL",
+        "STINGER"
+      ],
+      "BUICK": [
+        "ENCORE",
+        "ENCORE GX",
+        "REGAL SPORTBACK"
+      ],
+      "VOLKSWAGEN": [
+        "ATLAS",
+        "ATLAS CROSS SPORT",
+        "JETTA",
+        "TIGUAN"
+      ],
+      "NISSAN": [
+        "ALTIMA",
+        "ARMADA",
+        "LEAF",
+        "MAXIMA",
+        "MURANO",
+        "ROGUE SPORT",
+        "SENTRA",
+        "TITAN",
+        "VERSA"
+      ]
+    },
+    "2021": {
+      "FORD": [
+        "BRONCO",
+        "BRONCO SPORT",
+        "ECOSPORT",
+        "EDGE",
+        "EXPEDITION",
+        "F-150",
+        "F-250",
+        "FUSION",
+        "RANGER"
+      ],
+      "DODGE": [
+        "CHALLENGER",
+        "CHARGER",
+        "DURANGO",
+        "JOURNEY"
+      ],
+      "CHEVROLET": [
+        "BLAZER",
+        "CAMARO",
+        "EQUINOX",
+        "MALIBU",
+        "SUBURBAN",
+        "TAHOE",
+        "TRAILBLAZER",
+        "TRAVERSE",
+        "TRAX"
+      ],
+      "JEEP": [
+        "CHEROKEE",
+        "COMPASS",
+        "GLADIATOR",
+        "GRAND CHEROKEE L",
+        "RENEGADE"
+      ],
+      "CHRYSLER": [
+        "PACIFICA",
+        "VOYAGER"
+      ],
+      "MITSUBISHI": [
+        "ECLIPSE CROSS",
+        "OUTLANDER SPORT"
+      ],
+      "RAM": [
+        "1500 DS CLASSIC",
+        "1500 DT",
+        "2500",
+        "2500/3500"
+      ],
+      "HONDA": [
+        "INSIGHT",
+        "ODYSSEY",
+        "PASSPORT",
+        "RIDGELINE"
+      ],
+      "HYUNDAI": [
+        "VENUE"
+      ],
+      "SUBARU": [
+        "ASCENT",
+        "IMPREZA",
+        "LEGACY",
+        "OUTBACK"
+      ],
+      "TESLA": [
+        "MODEL 3",
+        "MODEL Y"
+      ],
+      "MAZDA": [
+        "3",
+        "6",
+        "CX3",
+        "CX30",
+        "CX9",
+        "MIATA MX5"
+      ],
+      "TOYOTA": [
+        "COROLLA",
+        "HIGHLANDER",
+        "RAV4",
+        "RAV4 PRIME",
+        "SIENNA",
+        "TACOMA",
+        "TUNDRA",
+        "VENZA"
+      ],
+      "KIA": [
+        "CARNIVAL",
+        "FORTE",
+        "K5",
+        "SEDONA",
+        "SELTOS",
+        "SOUL",
+        "STINGER"
+      ],
+      "BUICK": [
+        "ENCORE",
+        "ENCORE GX",
+        "REGAL SPORTBACK"
+      ],
+      "GMC": [
+        "YUKON"
+      ],
+      "VOLKSWAGEN": [
+        "ATLAS",
+        "ATLAS CROSS SPORT",
+        "JETTA",
+        "TIGUAN"
+      ],
+      "NISSAN": [
+        "ALTIMA",
+        "ARMADA",
+        "LEAF",
+        "MAXIMA",
+        "MURANO",
+        "ROGUE",
+        "ROGUE SPORT",
+        "SENTRA",
+        "TITAN",
+        "VERSA"
+      ]
+    },
+    "2022": {
+      "FORD": [
+        "BRONCO",
+        "BRONCO SPORT",
+        "ECOSPORT",
+        "EDGE",
+        "EXPEDITION",
+        "F-150",
+        "F-250",
+        "MAVERICK",
+        "RANGER",
+        "TRANSIT CONNECT"
+      ],
+      "DODGE": [
+        "CHALLENGER",
+        "CHARGER",
+        "DURANGO"
+      ],
+      "CHEVROLET": [
+        "BLAZER",
+        "BOLT",
+        "CAMARO",
+        "EQUINOX",
+        "MALIBU",
+        "SUBURBAN",
+        "TAHOE",
+        "TRAILBLAZER",
+        "TRAVERSE",
+        "TRAX"
+      ],
+      "JEEP": [
+        "CHEROKEE",
+        "COMPASS",
+        "GLADIATOR",
+        "GRAND CHEROKEE L",
+        "GRAND CHEROKEE WL",
+        "RENEGADE"
+      ],
+      "CHRYSLER": [
+        "PACIFICA",
+        "VOYAGER"
+      ],
+      "MITSUBISHI": [
+        "OUTLANDER",
+        "OUTLANDER SPORT"
+      ],
+      "RAM": [
+        "1500 DT",
+        "2500",
+        "2500/3500"
+      ],
+      "SUBARU": [
+        "ASCENT",
+        "IMPREZA",
+        "LEGACY",
+        "OUTBACK",
+        "WRX"
+      ],
+      "HONDA": [
+        "CIVIC",
+        "INSIGHT",
+        "ODYSSEY",
+        "PASSPORT",
+        "RIDGELINE"
+      ],
+      "HYUNDAI": [
+        "SANTA CRUZ",
+        "VENUE"
+      ],
+      "TESLA": [
+        "MODEL 3",
+        "MODEL Y"
+      ],
+      "MAZDA": [
+        "3",
+        "CX30",
+        "MIATA MX5"
+      ],
+      "TOYOTA": [
+        "COROLLA",
+        "COROLLA CROSS",
+        "GR86",
+        "HIGHLANDER",
+        "RAV4",
+        "RAV4 PRIME",
+        "SIENNA",
+        "TACOMA",
+        "TUNDRA",
+        "VENZA"
+      ],
+      "KIA": [
+        "CARNIVAL",
+        "FORTE",
+        "K5",
+        "SELTOS",
+        "SOUL",
+        "STINGER"
+      ],
+      "BUICK": [
+        "ENCORE GX"
+      ],
+      "GMC": [
+        "YUKON"
+      ],
+      "VOLKSWAGEN": [
+        "ATLAS",
+        "ATLAS CROSS SPORT",
+        "JETTA",
+        "TAOS",
+        "TIGUAN"
+      ],
+      "NISSAN": [
+        "370 Z",
+        "400 Z",
+        "ALTIMA",
+        "ARMADA",
+        "FRONTIER",
+        "LEAF",
+        "MAXIMA",
+        "MURANO",
+        "PATHFINDER",
+        "ROGUE",
+        "ROGUE SPORT",
+        "SENTRA",
+        "TITAN",
+        "VERSA"
+      ],
+      "ACURA": [
+        "ANARCHY"
+      ]
+    },
+    "2023": {
+      "FORD": [
+        "BRONCO",
+        "BRONCO SPORT",
+        "EDGE",
+        "EXPEDITION",
+        "F-150",
+        "F-250",
+        "MAVERICK",
+        "MUSTANG MACH-E",
+        "RANGER"
+      ],
+      "DODGE": [
+        "CHALLENGER",
+        "CHARGER",
+        "DURANGO",
+        "HORNET"
+      ],
+      "CHEVROLET": [
+        "BLAZER",
+        "BOLT",
+        "CAMARO",
+        "COLORADO",
+        "EQUINOX",
+        "MALIBU",
+        "SILVERADO",
+        "SUBURBAN",
+        "TAHOE",
+        "TRAILBLAZER",
+        "TRAVERSE"
+      ],
+      "JEEP": [
+        "COMPASS",
+        "GLADIATOR",
+        "GRAND CHEROKEE L",
+        "GRAND CHEROKEE WL",
+        "RENEGADE"
+      ],
+      "CHRYSLER": [
+        "PACIFICA",
+        "VOYAGER"
+      ],
+      "HONDA": [
+        "ACCORD",
+        "CIVIC",
+        "CRV",
+        "ODYSSEY",
+        "PASSPORT",
+        "PILOT",
+        "RIDGELINE"
+      ],
+      "MITSUBISHI": [
+        "OUTLANDER",
+        "OUTLANDER SPORT"
+      ],
+      "RAM": [
+        "1500 DT",
+        "2500",
+        "2500/3500"
+      ],
+      "SUBARU": [
+        "ASCENT",
+        "IMPREZA",
+        "LEGACY",
+        "OUTBACK",
+        "WRX"
+      ],
+      "HYUNDAI": [
+        "PALISADE",
+        "SANTA CRUZ",
+        "VENUE"
+      ],
+      "TESLA": [
+        "MODEL 3",
+        "MODEL Y"
+      ],
+      "MAZDA": [
+        "3",
+        "CX-50",
+        "CX30",
+        "CX5",
+        "CX50",
+        "MIATA MX5"
+      ],
+      "TOYOTA": [
+        "BZ4X",
+        "COROLLA",
+        "COROLLA CROSS",
+        "CROWN",
+        "GR86",
+        "GRAND HIGHLANDER",
+        "HIGHLANDER",
+        "PRIUS",
+        "PRIUS PRIME",
+        "RAV4",
+        "RAV4 PRIME",
+        "SEQUOIA",
+        "SIENNA",
+        "TACOMA",
+        "TUNDRA",
+        "VENZA"
+      ],
+      "KIA": [
+        "CARNIVAL",
+        "FORTE",
+        "K5",
+        "SELTOS",
+        "SOUL",
+        "TELLURIDE"
+      ],
+      "BUICK": [
+        "ENCORE GX"
+      ],
+      "GMC": [
+        "CANYON",
+        "SIERRA",
+        "YUKON"
+      ],
+      "VOLKSWAGEN": [
+        "ATLAS CROSS SPORT",
+        "GOLF GTI",
+        "ID4",
+        "JETTA",
+        "TAOS",
+        "TIGUAN"
+      ],
+      "NISSAN": [
+        "ALTIMA",
+        "ARIYA",
+        "ARMADA",
+        "FRONTIER",
+        "LEAF",
+        "MURANO",
+        "PATHFINDER",
+        "ROGUE",
+        "SENTRA",
+        "TITAN",
+        "VERSA"
+      ],
+      "POLARIS": [
+        "RAZOR"
+      ],
+      "VOLVO": [
+        "XC40",
+        "XC60"
+      ]
+    },
+    "2024": {
+      "FORD": [
+        "BRONCO",
+        "EDGE",
+        "ESCAPE",
+        "EXPEDITION",
+        "F-150",
+        "F-250",
+        "MAVERICK",
+        "MUSTANG",
+        "MUSTANG MACH-E"
+      ],
+      "DODGE": [
+        "CHALLENGER",
+        "DURANGO",
+        "HORNET"
+      ],
+      "CHEVROLET": [
+        "BLAZER",
+        "CAMARO",
+        "COLORADO",
+        "EQUINOX",
+        "MALIBU",
+        "SILVERADO",
+        "SUBURBAN",
+        "TAHOE",
+        "TRAILBLAZER"
+      ],
+      "JEEP": [
+        "COMPASS",
+        "GLADIATOR",
+        "GRAND CHEROKEE L",
+        "GRAND CHEROKEE WL",
+        "WRANGLER 4XE",
+        "WRANGLER JL",
+        "WRANGLER XE"
+      ],
+      "CHRYSLER": [
+        "PACIFICA",
+        "VOYAGER"
+      ],
+      "HONDA": [
+        "ACCORD",
+        "CIVIC",
+        "CRV",
+        "ODYSSEY",
+        "PILOT",
+        "PROLOGUE",
+        "RIDGELINE"
+      ],
+      "MITSUBISHI": [
+        "OUTLANDER",
+        "OUTLANDER SPORT"
+      ],
+      "RAM": [
+        "1500 DT",
+        "2500",
+        "2500/3500"
+      ],
+      "SUBARU": [
+        "ASCENT",
+        "BRZ",
+        "CROSSTREK",
+        "IMPREZA",
+        "OUTBACK",
+        "SOLTERRA",
+        "WRX"
+      ],
+      "HYUNDAI": [
+        "ELANTRA",
+        "KONA",
+        "PALISADE",
+        "SANTA CRUZ",
+        "SANTA FE",
+        "TUCSON",
+        "VENUE"
+      ],
+      "TESLA": [
+        "CYBERTRUCK",
+        "MODEL Y"
+      ],
+      "MAZDA": [
+        "3",
+        "CX-50",
+        "CX30",
+        "CX5",
+        "MIATA MX5"
+      ],
+      "TOYOTA": [
+        "COROLLA",
+        "COROLLA CROSS",
+        "COROLLA GR",
+        "CROWN",
+        "GR86",
+        "GRAND HIGHLANDER",
+        "HIGHLANDER",
+        "LANDCRUISER",
+        "PRIUS",
+        "PRIUS PRIME",
+        "RAV4",
+        "RAV4 PRIME",
+        "SEQUOIA",
+        "SIENNA",
+        "TUNDRA"
+      ],
+      "KIA": [
+        "CARNIVAL",
+        "EV6",
+        "K5",
+        "NIRO",
+        "SELTOS",
+        "SORENTO",
+        "SOUL",
+        "SPORTAGE",
+        "TELLURIDE"
+      ],
+      "BUICK": [
+        "ENCORE GX",
+        "ENVISTA"
+      ],
+      "GMC": [
+        "ACADIA",
+        "CANYON",
+        "SIERRA",
+        "YUKON"
+      ],
+      "VOLKSWAGEN": [
+        "TAOS",
+        "TIGUAN"
+      ],
+      "POLESTAR": [
+        "2"
+      ],
+      "NISSAN": [
+        "ALTIMA",
+        "ARIYA",
+        "ARMADA",
+        "FRONTIER",
+        "LEAF",
+        "MURANO",
+        "PATHFINDER",
+        "ROGUE",
+        "SENTRA",
+        "TITAN",
+        "VERSA"
+      ]
+    },
+    "2025": {
+      "FORD": [
+        "BRONCO",
+        "ESCAPE",
+        "EXPLORER",
+        "F-150",
+        "F-250",
+        "MAVERICK",
+        "MUSTANG",
+        "MUSTANG MACH-E"
+      ],
+      "DODGE": [
+        "CHALLENGER",
+        "DURANGO",
+        "HORNET"
+      ],
+      "CHEVROLET": [
+        "BLAZER",
+        "COLORADO",
+        "MALIBU",
+        "SILVERADO",
+        "SUBURBAN",
+        "TAHOE",
+        "TRAILBLAZER"
+      ],
+      "JEEP": [
+        "COMPASS",
+        "GLADIATOR",
+        "GRAND CHEROKEE L",
+        "GRAND CHEROKEE WL",
+        "WRANGLER 4XE",
+        "WRANGLER JL",
+        "WRANGLER XE"
+      ],
+      "CHRYSLER": [
+        "PACIFICA",
+        "VOYAGER"
+      ],
+      "HONDA": [
+        "ACCORD",
+        "CIVIC",
+        "CRV",
+        "HRV",
+        "ODYSSEY",
+        "PILOT",
+        "PROLOGUE",
+        "RIDGELINE"
+      ],
+      "MITSUBISHI": [
+        "OUTLANDER"
+      ],
+      "RAM": [
+        "1500 DT",
+        "2500",
+        "2500/3500"
+      ],
+      "SUBARU": [
+        "ASCENT",
+        "CROSSTREK",
+        "FORESTER",
+        "IMPREZA",
+        "OUTBACK",
+        "WRX"
+      ],
+      "HYUNDAI": [
+        "ELANTRA",
+        "KONA",
+        "PALISADE",
+        "SANTA CRUZ",
+        "SANTA FE",
+        "TUCSON",
+        "VENUE"
+      ],
+      "TESLA": [
+        "MODEL Y"
+      ],
+      "MAZDA": [
+        "3",
+        "CX-50",
+        "CX30",
+        "CX5",
+        "MIATA MX5"
+      ],
+      "TOYOTA": [
+        "4RUNNER",
+        "CAMRY",
+        "COROLLA",
+        "COROLLA CROSS",
+        "CROWN",
+        "GR86",
+        "GRAND HIGHLANDER",
+        "HIGHLANDER",
+        "PRIUS",
+        "PRIUS PRIME",
+        "RAV4",
+        "RAV4 PRIME",
+        "SEQUOIA",
+        "SIENNA",
+        "TACOMA",
+        "TUNDRA"
+      ],
+      "KIA": [
+        "CARNIVAL",
+        "EV6",
+        "K4",
+        "K5",
+        "NIRO",
+        "SELTOS",
+        "SORENTO",
+        "SOUL",
+        "SPORTAGE",
+        "TELLURIDE"
+      ],
+      "BUICK": [
+        "ENCORE GX",
+        "ENVISTA"
+      ],
+      "GMC": [
+        "ACADIA",
+        "CANYON",
+        "SIERRA",
+        "TERRAIN",
+        "YUKON"
+      ],
+      "VOLKSWAGEN": [
+        "TAOS"
+      ],
+      "POLESTAR": [
+        "2"
+      ],
+      "NISSAN": [
+        "ALTIMA",
+        "ARIYA",
+        "ARMADA",
+        "FRONTIER",
+        "KICKS",
+        "LEAF",
+        "PATHFINDER",
+        "ROGUE",
+        "SENTRA",
+        "VERSA"
+      ]
+    }
+  },
+  "MakeTrim": {
+    "1984": {
+      "BMW": {
+        "3181": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHEVROLET": {
+        "CORVETTE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "1985": {
+      "BMW": {
+        "3181": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "3251": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHEVROLET": {
+        "MONTE CARLO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "1986": {
+      "NISSAN": {
+        "300": [
+          "ZX"
+        ]
+      }
+    },
+    "1987": {
+      "NISSAN": {
+        "300": [
+          "ZX"
+        ]
+      }
+    },
+    "1988": {
+      "NISSAN": {
+        "300": [
+          "ZX"
+        ]
+      },
+      "ACURA": {
+        "LEGEND": [
+          "L"
+        ]
+      }
+    },
+    "1989": {
+      "NISSAN": {
+        "300": [
+          "ZX"
+        ],
+        "240 SX": [
+          "SE"
+        ]
+      },
+      "MAZDA": {
+        "MPV": [
+          "Luxury/Touring"
+        ]
+      },
+      "PONTIAC": {
+        "FIREBIRD": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "1990": {
+      "NISSAN": {
+        "300": [
+          "ZX"
+        ]
+      },
+      "ACURA": {
+        "INTEGRA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "TOYOTA": {
+        "CELICA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SUPRA GR": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "LEXUS": {
+        "LS": [
+          "400"
+        ]
+      },
+      "MAZDA": {
+        "MIATA": [
+          "Roadster"
+        ]
+      }
+    },
+    "1991": {
+      "TOYOTA": {
+        "MR2": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MERCURY": {
+        "CAPRI": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "1992": {
+      "VOLKSWAGEN": {
+        "PASSAT": [
+          "GL"
+        ]
+      },
+      "ACURA": {
+        "VIGOR": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHEVROLET": {
+        "C1500": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CAPRICE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "DODGE": {
+        "DAKOTA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "STEALTH": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MITSUBISHI": {
+        "3000": [
+          "GT"
+        ]
+      }
+    },
+    "1993": {
+      "PONTIAC": {
+        "GRAND AM": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "LEXUS": {
+        "ES": [
+          "300"
+        ],
+        "SC": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MAZDA": {
+        "RX-7": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MX6": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "FORD": {
+        "PROBE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TAURUS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "1994": {
+      "CHEVROLET": {
+        "IMPALA": [
+          "SS"
+        ]
+      },
+      "DODGE": {
+        "RAM": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "NISSAN": {
+        "QUEST": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "FORD": {
+        "F-250/350/450/550": [
+          "XLT"
+        ],
+        "THUNDERBIRD": [
+          "LX"
+        ]
+      },
+      "CHRYSLER": {
+        "LHS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "1995": {
+      "BMW": {
+        "3 SERIES": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "GMC": {
+        "SONOMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "INFINITI": {
+        "I-30": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "TOYOTA": {
+        "AVALON": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "T-100": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SATURN": {
+        "SC-2": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "PONTIAC": {
+        "SUNFIRE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MITSUBISHI": {
+        "ECLIPSE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MERCURY": {
+        "GRAND MARQUIS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MERCEDES": {
+        "C220": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "C280": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "LINCOLN": {
+        "TOWN CAR": [
+          "Signature"
+        ]
+      },
+      "DODGE": {
+        "AVENGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHEVROLET": {
+        "C3500": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CAVALIER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "LUMINA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "S10": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "T-100": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "NISSAN": {
+        "200": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "1996": {
+      "ACURA": {
+        "CL": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TL": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "AM GENERAL": {
+        "HUMMER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "BMW": {
+        "Z-3": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHEVROLET": {
+        "ASTROVAN": [
+          "Base"
+        ]
+      },
+      "CHRYSLER": {
+        "TOWN & COUNTRY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "DODGE": {
+        "CARAVAN": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "GMC": {
+        "SAFARI VAN": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MAZDA": {
+        "MILLENIA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MERCURY": {
+        "MOUNTAINEER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "VILLAGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SATURN": {
+        "SL-2": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SW-2": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SUZUKI": {
+        "SIDEKICK": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "1997": {
+      "ACURA": {
+        "SLX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "BUICK": {
+        "CENTURY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "LE SABRE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CADILLAC": {
+        "CATERA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHEVROLET": {
+        "EXPRESS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "HYUNDAI": {
+        "TIBURON": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MAZDA": {
+        "PROTEGE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MERCURY": {
+        "SABLE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "OLDSMOBILE": {
+        "OUTCLASS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "PLYMOUTH": {
+        "PROWLER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "PONTIAC": {
+        "GRAND PRIX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TRANS AM": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "1998": {
+      "AUDI": {
+        "A4": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHRYSLER": {
+        "CONCORDE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "DODGE": {
+        "INTREPID": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "FORD": {
+        "CONTOUR": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CROWN VICTORIA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "WINDSTAR": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "GEO": {
+        "PRIZM": [
+          "LSI"
+        ]
+      },
+      "GMC": {
+        "JIMMY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SAFARI": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "ISUZU": {
+        "HOMBRE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "OASIS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "LEXUS": {
+        "GS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "LX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "RX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MERCEDES": {
+        "M320": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "M430": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MERCURY": {
+        "MYSTIQUE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "OLDSMOBILE": {
+        "INTRIGUE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "VOLKSWAGEN": {
+        "BEETLE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "1999": {
+      "CADILLAC": {
+        "ESCALADE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "INFINITI": {
+        "G-20": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "LANDROVER": {
+        "FREELANDER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "DEFENDER 110": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MITSUBISHI": {
+        "GALANT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "OLDSMOBILE": {
+        "ALERO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "PORSCHE": {
+        "BOXSTER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SUZUKI": {
+        "VITARA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "TOYOTA": {
+        "SOLARA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "2000": {
+      "ACURA": {
+        "NSX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "BUICK": {
+        "PARK AVENUE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHEVROLET": {
+        "VENTURE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "DODGE": {
+        "NEON": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "FORD": {
+        "ESCORT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "EXCURSION": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "FOCUS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "HONDA": {
+        "S2000": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "HYUNDAI": {
+        "SONATA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "ISUZU": {
+        "MEGALUX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "RODEO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TROOPER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "KIA": {
+        "SEPHIA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SPECTRA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MAZDA": {
+        "B SERIES": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "NISSAN": {
+        "XTERRA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "PONTIAC": {
+        "BONNEVILLE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SATURN": {
+        "LW-2": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "LS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SUBARU": {
+        "LEGACY OUTBACK": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "TOYOTA": {
+        "ACCESS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MR2": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "2001": {
+      "CHRYSLER": {
+        "PT CRUISER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "DODGE": {
+        "STRATUS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MAZDA": {
+        "626": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TRIBUTE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MITSUBISHI": {
+        "MONTERO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "PONTIAC": {
+        "AZTEK": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MONTANA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SATURN": {
+        "SC-1": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "TOYOTA": {
+        "ECHO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "VOLKSWAGEN": {
+        "CABRIO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "2002": {
+      "ACURA": {
+        "RSX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "BUICK": {
+        "RENDEZVOUS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHEVROLET": {
+        "AVALANCHE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "GMC": {
+        "ENVOY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "ISUZU": {
+        "AXIOM": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "JEEP": {
+        "LIBERTY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "LEXUS": {
+        "IS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MERCEDES": {
+        "C230": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MINI COOPER": {
+        "HATCHBACK": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MITSUBISHI": {
+        "LANCER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MONTERO SPORT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SATURN": {
+        "VUE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "L": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "2003": {
+      "CHEVROLET": {
+        "SSR": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "KODIAK": [
+          "4500"
+        ]
+      },
+      "FORD": {
+        "EXPLORER SPORT TRAC": [
+          "XLS/XLT"
+        ]
+      },
+      "HONDA": {
+        "ELEMENT": [
+          "DX/EX/LX"
+        ]
+      },
+      "INFINITI": {
+        "G-35": [
+          "Coupe"
+        ]
+      },
+      "ISUZU": {
+        "ASCENDER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "LINCOLN": {
+        "NAVIGATOR": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MAZDA": {
+        "`6": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MITSUBISHI": {
+        "LANCER EVOLUTION": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "NISSAN": {
+        "350Z": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "PONTIAC": {
+        "VIBE": [
+          "AWD/Base/GT"
+        ]
+      },
+      "SATURN": {
+        "ION": [
+          "1/ 2 / 3"
+        ]
+      },
+      "SUBARU": {
+        "BAJA SPORT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SUZUKI": {
+        "GRAND VITARA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "XL7": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "TOYOTA": {
+        "MATRIX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "2004": {
+      "ACURA": {
+        "NSX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "KIA": {
+        "AMANTI": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MAZDA": {
+        "RX-8": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MITSUBISHI": {
+        "ENDEAVOR": [
+          "LS/XLS"
+        ]
+      },
+      "SCION": {
+        "XB": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SUZUKI": {
+        "FORENZA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "VOLVO": {
+        "S60": [
+          "R"
+        ],
+        "XC90": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "2005": {
+      "ACURA": {
+        "TSX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "BUICK": {
+        "LA CROSSE": [
+          "CX"
+        ],
+        "TERRAZA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHEVROLET": {
+        "UPLANDER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "COBALT": [
+          "LS/LT"
+        ]
+      },
+      "CHRYSLER": {
+        "300": [
+          "Touring"
+        ],
+        "CROSSFIRE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "DODGE": {
+        "MAGNUM": [
+          "RT/SE/SRT-8/SXT"
+        ]
+      },
+      "FORD": {
+        "FIVE HUNDRED": [
+          "SE/SEL"
+        ],
+        "FREESTAR": [
+          "S/SE/SEL/SES"
+        ],
+        "FREESTYLE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "KIA": {
+        "SPECTRA 5": [
+          "SX"
+        ]
+      },
+      "LEXUS": {
+        "GX": [
+          "460"
+        ]
+      },
+      "MINI COOPER": {
+        "CONVERTIBLE": [
+          "S"
+        ]
+      },
+      "PONTIAC": {
+        "G6": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "GTO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SAAB": {
+        "9-2X": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SATURN": {
+        "RELAY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "VOLVO": {
+        "S60": [
+          "R"
+        ]
+      }
+    },
+    "2006": {
+      "BUICK": {
+        "LUCERNE": [
+          "CX"
+        ]
+      },
+      "ISUZU": {
+        "I-280": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "I-290": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "I-370": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "JEEP": {
+        "COMMANDER": [
+          "Sport"
+        ]
+      },
+      "KIA": {
+        "RIO": [
+          "Base/LX/SX"
+        ]
+      },
+      "LINCOLN": {
+        "MARK LT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MAZDA": {
+        "5": [
+          "Sport/Touring"
+        ]
+      },
+      "MERCURY": {
+        "MILAN": [
+          "Base/Premier"
+        ]
+      },
+      "MITSUBISHI": {
+        "RAIDER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "PONTIAC": {
+        "TORRENT": [
+          "Base"
+        ],
+        "SOLSTICE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SUBARU": {
+        "B9 TRIBECA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "IMPREZA WRX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "VOLKSWAGEN": {
+        "RABBIT": [
+          "2.5"
+        ]
+      },
+      "VOLVO": {
+        "C70": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "S40": [
+          "S40/V50"
+        ]
+      }
+    },
+    "2007": {
+      "CHEVROLET": {
+        "AVEO 5": [
+          "LS/LT"
+        ],
+        "HHR PANEL WAGON": [
+          "LS/LT"
+        ],
+        "HHR WAGON": [
+          "LS/LT"
+        ]
+      },
+      "CHRYSLER": {
+        "ASPEN": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "DODGE": {
+        "CALIBER": [
+          "RT/SE/SXT"
+        ],
+        "NITRO": [
+          "RT/SE/SXT"
+        ]
+      },
+      "FORD": {
+        "ECONOLINE": [
+          "Cargo Van"
+        ],
+        "F-650": [
+          "XLT"
+        ]
+      },
+      "HONDA": {
+        "FIT": [
+          "Sport"
+        ]
+      },
+      "HYUNDAI": {
+        "AZERA": [
+          "SE"
+        ],
+        "ENTOURAGE": [
+          "GLS/SE"
+        ],
+        "VERACRUZ": [
+          "GLS/SE"
+        ]
+      },
+      "ISUZU": {
+        "I-350": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "JEEP": {
+        "COMPASS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "PATRIOT": [
+          "Sport"
+        ]
+      },
+      "KIA": {
+        "RONDO": [
+          "EX/LX"
+        ]
+      },
+      "MAZDA": {
+        "CX7": [
+          "I/Sport/SV"
+        ]
+      },
+      "MINI COOPER": {
+        "CLUBMAN": [
+          "Base/S"
+        ]
+      },
+      "SCION": {
+        "TC": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "XA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "TOYOTA": {
+        "FJ CRUISER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "2008": {
+      "DODGE": {
+        "SPRINTER VAN": [
+          "Cargo"
+        ],
+        "VIPER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MERCURY": {
+        "MARINER": [
+          "Base/Hybrid/Luxury"
+        ]
+      },
+      "PONTIAC": {
+        "G8": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SATURN": {
+        "ASTRA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "AURA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "OUTLOOK": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SKY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SCION": {
+        "XD": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SMART": {
+        "FORTWO": [
+          "Cabriolet/Pasion Coupe/Pure"
+        ]
+      },
+      "SUZUKI": {
+        "SX4": [
+          "Base/LE/S[prt/Touring"
+        ]
+      },
+      "VOLVO": {
+        "C30": [
+          "T5"
+        ],
+        "V70": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX70": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "2009": {
+      "BUICK": {
+        "ENCLAVE": [
+          "CX"
+        ]
+      },
+      "FORD": {
+        "FLEX": [
+          "SE"
+        ],
+        "E-150 / E-250 / E-350 / E-450": [
+          "XL Passenger Van/XLT Passenger Van"
+        ]
+      },
+      "KIA": {
+        "BORREGO": [
+          "EX/LX"
+        ]
+      },
+      "NISSAN": {
+        "CUBE": [
+          "KROM / 1.8 / 1.8 S / 1.8 SL"
+        ]
+      },
+      "PONTIAC": {
+        "G3": [
+          "Base"
+        ]
+      },
+      "VOLKSWAGEN": {
+        "RIOUTAN": [
+          "S/SE"
+        ]
+      }
+    },
+    "2010": {
+      "HYUNDAI": {
+        "GENESIS": [
+          "2.0T / 3.8"
+        ]
+      },
+      "MERCEDES": {
+        "SPRINTER": [
+          "Cargo Van"
+        ]
+      },
+      "SUZUKI": {
+        "EQUATOR": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "KIZASHI": [
+          "GTS / SE / S"
+        ]
+      },
+      "CHRYSLER": {
+        "SEBRING": [
+          "BASE"
+        ]
+      }
+    },
+    "2011": {
+      "DODGE": {
+        "JOURNEY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CADILLAC": {
+        "CTS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHRYSLER": {
+        "200": [
+          "LX / Touring"
+        ]
+      },
+      "FORD": {
+        "FIESTA": [
+          "S / SE / SEL"
+        ]
+      },
+      "HONDA": {
+        "CR-Z HYBRID": [
+          "EX / LX"
+        ]
+      },
+      "KIA": {
+        "FORTE 5": [
+          "EX / SX"
+        ]
+      },
+      "LEXUS": {
+        "CT": [
+          "200H"
+        ]
+      },
+      "MITSUBISHI": {
+        "LANCER SPORTBACK": [
+          "GTS"
+        ]
+      },
+      "NISSAN": {
+        "JUKE": [
+          "NISMO / S / SV"
+        ]
+      }
+    },
+    "2012": {
+      "DODGE": {
+        "JOURNEY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "DURANGO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "GRAND CARAVAN": [
+          "EXPRESS / SE"
+        ]
+      },
+      "BUICK": {
+        "VERANO": [
+          "Base 4DR"
+        ]
+      },
+      "CHEVROLET": {
+        "CAPTIVA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CRUZE": [
+          "ECO / LS / LT"
+        ],
+        "SONIC": [
+          "LS / LT"
+        ]
+      },
+      "FIAT": {
+        "500": [
+          "ABARTH / EASY / LOUNGE / POP / SPORT"
+        ]
+      },
+      "NISSAN": {
+        "NV200": [
+          "Cargo Van"
+        ]
+      },
+      "SCION": {
+        "IQ": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "TOYOTA": {
+        "PRIUS C": [
+          "II / III / IV / L / LE"
+        ],
+        "PRIUS V": [
+          "III"
+        ]
+      }
+    },
+    "2013": {
+      "DODGE": {
+        "JOURNEY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "DURANGO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "DART": [
+          "Limited / Rallye / SE /  SXT"
+        ]
+      },
+      "MINI COOPER": {
+        "COUNTRYMAN": [
+          "Base / S"
+        ],
+        "PACEMAN": [
+          "S"
+        ]
+      },
+      "TOYOTA": {
+        "FR-S": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHEVROLET": {
+        "SPARK": [
+          "1LT /  2LT / LS"
+        ]
+      }
+    },
+    "2014": {
+      "DODGE": {
+        "JOURNEY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "DURANGO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "FIAT": {
+        "500L": [
+          "Easy / Pop"
+        ]
+      },
+      "MINI COOPER": {
+        "HARDTOP": [
+          "Base / S"
+        ]
+      },
+      "NISSAN": {
+        "NOTE": [
+          "S/SV"
+        ]
+      },
+      "SUBARU": {
+        "BRZ": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "XV CROSSTREK": [
+          "Base / Hybrid"
+        ]
+      },
+      "TOYOTA": {
+        "TUNDRA": [
+          "CREWMAX SR5 / TRD PRO"
+        ]
+      }
+    },
+    "2015": {
+      "FORD": {
+        "EDGE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "DODGE": {
+        "JOURNEY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHALLENGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHARGER": [
+          "Base Bucket",
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "Scat Pack / SRT"
+        ],
+        "DURANGO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "JEEP": {
+        "RENEGADE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "KIA": {
+        "SEDONA": [
+          "L/LX"
+        ]
+      },
+      "TOYOTA": {
+        "TUNDRA": [
+          "CREWMAX SR5 / TRD PRO"
+        ]
+      }
+    },
+    "2016": {
+      "FORD": {
+        "EDGE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "DODGE": {
+        "JOURNEY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHALLENGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHARGER": [
+          "Base Bucket",
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "Scat Pack / SRT"
+        ],
+        "DURANGO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHEVROLET": {
+        "CAMARO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MALIBU (NEW BODY)`": [
+          "Hybrid"
+        ],
+        "CITY EXPRESS": [
+          "Cargo Van"
+        ]
+      },
+      "JEEP": {
+        "RENEGADE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MAZDA": {
+        "MIATA MX5": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX9": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX3": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "TOYOTA": {
+        "SCION IA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SCION IM": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "COROLLA IM": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "HILUX": [
+          "SR5 Special Double Cab / SR5 Sport Double Cab"
+        ],
+        "TACOMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TUNDRA": [
+          "CREWMAX SR5 / TRD PRO"
+        ]
+      },
+      "KIA": {
+        "SEDONA": [
+          "L/LX"
+        ]
+      },
+      "NISSAN": {
+        "TITAN": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "FIAT": {
+        "500X": [
+          "Easy / Pop /  Trekking"
+        ]
+      },
+      "VOLKSWAGEN": {
+        "GOLF SPORTWAGEN": [
+          "S / SE"
+        ]
+      }
+    },
+    "2017": {
+      "FORD": {
+        "C-MAX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "EDGE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "FUSION": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "DODGE": {
+        "JOURNEY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHALLENGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHARGER": [
+          "Base Bucket",
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "Scat Pack / SRT"
+        ],
+        "DURANGO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHEVROLET": {
+        "CAMARO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "BOLT EV": [
+          "LT"
+        ]
+      },
+      "JEEP": {
+        "RENEGADE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHRYSLER": {
+        "200": [
+          "S"
+        ],
+        "PACIFICA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "RAM": {
+        "1500/2500/3500": [
+          "Crew Cab",
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "HONDA": {
+        "RIDGELINE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SUBARU": {
+        "IMPREZA": [
+          "Sedan / 5-Door",
+          "Sedan / 5-Door/Matches SPORT Trim"
+        ]
+      },
+      "MAZDA": {
+        "MIATA MX5": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX9": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX3": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "TOYOTA": {
+        "YARIS": [
+          "iA"
+        ],
+        "TACOMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TUNDRA": [
+          "CREWMAX SR5 / TRD PRO"
+        ]
+      },
+      "KIA": {
+        "SEDONA": [
+          "L/LX"
+        ]
+      },
+      "NISSAN": {
+        "ARMADA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TITAN": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ROGUE SPORT": [
+          "S/SV"
+        ],
+        "VERSA NOTE": [
+          "S / SV / S Plus"
+        ],
+        "TITAN XD": [
+          "PRO-4X / S / SV"
+        ]
+      },
+      "FIAT": {
+        "124 SPYDER": [
+          "Classica"
+        ]
+      },
+      "HYUNDAI": {
+        "IONIQ HYBRID": [
+          "Blue / SEL / SE"
+        ]
+      },
+      "INFINITI": {
+        "QX30": [
+          "LUXE /  PURE"
+        ]
+      }
+    },
+    "2018": {
+      "FORD": {
+        "ECOSPORT": [
+          "SE"
+        ],
+        "EXPEDITION": [
+          "XLT / XLT MAX"
+        ],
+        "EDGE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "FUSION": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "DODGE": {
+        "JOURNEY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHALLENGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHARGER": [
+          "Base Bucket",
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "Scat Pack / SRT"
+        ],
+        "DURANGO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHEVROLET": {
+        "EQUINOX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CAMARO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TRAVERSE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "VOLT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "JEEP": {
+        "RENEGADE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHEROKEE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "COMPASS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHRYSLER": {
+        "PACIFICA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MITSUBISHI": {
+        "ECLIPSE CROSS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "HONDA": {
+        "RIDGELINE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ODYSSEY": [
+          "EX/LX"
+        ]
+      },
+      "SUBARU": {
+        "IMPREZA": [
+          "Sedan / 5-Door",
+          "Sedan / 5-Door/Matches SPORT Trim"
+        ]
+      },
+      "TESLA": {
+        "MODEL 3": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MAZDA": {
+        "6": [
+          "SPORT"
+        ],
+        "MIATA MX5": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX9": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX3": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "TOYOTA": {
+        "C-HR": [
+          "XLE/XLE Premium"
+        ],
+        "TACOMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TUNDRA": [
+          "CREWMAX SR5 / TRD PRO"
+        ]
+      },
+      "KIA": {
+        "STINGER": [
+          "GT"
+        ],
+        "SEDONA": [
+          "L/LX"
+        ]
+      },
+      "BUICK": {
+        "REGAL SPORTBACK": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "REGAL TOUR X": [
+          "1SV / Preferred"
+        ],
+        "ENVISON": [
+          "Base / Preferred"
+        ]
+      },
+      "VOLKSWAGEN": {
+        "TIGUAN": [
+          "S"
+        ],
+        "ATLAS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "NISSAN": {
+        "MAXIMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "LEAF": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ARMADA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TITAN": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ROGUE SPORT": [
+          "S/SV"
+        ]
+      }
+    },
+    "2019": {
+      "FORD": {
+        "ECOSPORT": [
+          "SE"
+        ],
+        "RANGER": [
+          "XLT"
+        ],
+        "EXPEDITION": [
+          "XLT / XLT MAX"
+        ],
+        "EDGE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "FUSION": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "DODGE": {
+        "JOURNEY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHALLENGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHARGER": [
+          "Base Bucket",
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "Scat Pack / SRT"
+        ],
+        "DURANGO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHEVROLET": {
+        "TRAX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "BLAZER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "EQUINOX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CAMARO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TRAVERSE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "VOLT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "JEEP": {
+        "RENEGADE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHEROKEE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "COMPASS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHRYSLER": {
+        "PACIFICA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "RAM": {
+        "2500": [
+          "POWER WAGON"
+        ],
+        "2500/3500": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "1500 DT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MITSUBISHI": {
+        "ECLIPSE CROSS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "HONDA": {
+        "RIDGELINE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ODYSSEY": [
+          "EX/LX"
+        ],
+        "PASSPORT": [
+          "Sport"
+        ],
+        "INSIGHT": [
+          "EX/LX"
+        ],
+        "CLARITY": [
+          "Base/Plug-in Hybrid"
+        ]
+      },
+      "HYUNDAI": {
+        "VELOSTER": [
+          "2.0 Premium"
+        ]
+      },
+      "SUBARU": {
+        "IMPREZA": [
+          "Sedan / 5-Door",
+          "Sedan / 5-Door/Matches SPORT Trim"
+        ],
+        "ASCENT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "TESLA": {
+        "MODEL 3": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MAZDA": {
+        "3": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "6": [
+          "SPORT"
+        ],
+        "MIATA MX5": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX9": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX3": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "TOYOTA": {
+        "RAV4": [
+          "LE/XLE",
+          "Le/XLE",
+          "XSE Hybrid"
+        ],
+        "TACOMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TUNDRA": [
+          "CREWMAX SR5 / TRD PRO"
+        ]
+      },
+      "KIA": {
+        "STINGER": [
+          "GT"
+        ],
+        "SEDONA": [
+          "L/LX"
+        ],
+        "OPTIMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "FORTE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "BUICK": {
+        "REGAL SPORTBACK": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ENCORE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "VOLKSWAGEN": {
+        "TIGUAN": [
+          "S"
+        ],
+        "JETTA": [
+          "GLI"
+        ],
+        "ATLAS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "NISSAN": {
+        "MAXIMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "LEAF": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MURANO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ALTIMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ARMADA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TITAN": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ROGUE SPORT": [
+          "S/SV"
+        ]
+      }
+    },
+    "2020": {
+      "FORD": {
+        "ECOSPORT": [
+          "SE"
+        ],
+        "RANGER": [
+          "XLT"
+        ],
+        "EXPEDITION": [
+          "XLT / XLT MAX"
+        ],
+        "EDGE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "FUSION": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "DODGE": {
+        "JOURNEY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHALLENGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHARGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "Scat Pack / SRT"
+        ],
+        "DURANGO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHEVROLET": {
+        "TRAX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "BLAZER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "EQUINOX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CAMARO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TRAVERSE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "JEEP": {
+        "RENEGADE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHEROKEE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "GLADIATOR": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ],
+        "COMPASS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHRYSLER": {
+        "PACIFICA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "VOYAGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MITSUBISHI": {
+        "OUTLANDER SPORT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ECLIPSE CROSS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "RAM": {
+        "2500": [
+          "POWER WAGON"
+        ],
+        "2500/3500": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "1500 DT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "HONDA": {
+        "RIDGELINE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ODYSSEY": [
+          "EX/LX"
+        ],
+        "PASSPORT": [
+          "Sport"
+        ],
+        "INSIGHT": [
+          "EX/LX"
+        ]
+      },
+      "HYUNDAI": {
+        "VENUE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SUBARU": {
+        "LEGACY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "OUTBACK": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "IMPREZA": [
+          "Sedan / 5-Door",
+          "Sedan / 5-Door/Matches SPORT Trim"
+        ],
+        "ASCENT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "TESLA": {
+        "MODEL 3": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MODEL Y": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MAZDA": {
+        "3": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "6": [
+          "SPORT"
+        ],
+        "MIATA MX5": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX9": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX30": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX3": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "TOYOTA": {
+        "COROLLA": [
+          "SE/XSE"
+        ],
+        "HIGHLANDER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "RAV4": [
+          "LE/XLE",
+          "Le/XLE",
+          "XSE Hybrid"
+        ],
+        "TACOMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TUNDRA": [
+          "CREWMAX SR5 / TRD PRO"
+        ]
+      },
+      "KIA": {
+        "STINGER": [
+          "GT"
+        ],
+        "SOUL": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SEDONA": [
+          "L/LX"
+        ],
+        "OPTIMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "FORTE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "BUICK": {
+        "REGAL SPORTBACK": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ENCORE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ENCORE GX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "VOLKSWAGEN": {
+        "TIGUAN": [
+          "S"
+        ],
+        "JETTA": [
+          "GLI"
+        ],
+        "ATLAS CROSS SPORT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ATLAS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "NISSAN": {
+        "MAXIMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "LEAF": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MURANO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ALTIMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ARMADA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TITAN": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "VERSA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ROGUE SPORT": [
+          "S/SV"
+        ],
+        "SENTRA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "2021": {
+      "FORD": {
+        "ECOSPORT": [
+          "SE"
+        ],
+        "BRONCO SPORT": [
+          "Base-Big Bend"
+        ],
+        "F-150": [
+          "XLT"
+        ],
+        "RANGER": [
+          "XLT"
+        ],
+        "EXPEDITION": [
+          "XLT / XLT MAX"
+        ],
+        "EDGE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "FUSION": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "BRONCO": [
+          "BIGBENDPACKAGE",
+          "Badlands / Black Diamond"
+        ],
+        "F-250": [
+          "XLT"
+        ]
+      },
+      "DODGE": {
+        "JOURNEY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHALLENGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHARGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "Scat Pack / SRT"
+        ],
+        "DURANGO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHEVROLET": {
+        "TRAILBLAZER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TRAX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "BLAZER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SUBURBAN": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "EQUINOX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CAMARO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TRAVERSE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TAHOE": [
+          "LS"
+        ]
+      },
+      "JEEP": {
+        "RENEGADE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHEROKEE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "GLADIATOR": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ],
+        "COMPASS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ],
+        "GRAND CHEROKEE L": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHRYSLER": {
+        "PACIFICA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "VOYAGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MITSUBISHI": {
+        "OUTLANDER SPORT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ECLIPSE CROSS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "RAM": {
+        "2500": [
+          "POWER WAGON"
+        ],
+        "2500/3500": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "1500 DT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "1500 DS CLASSIC": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "Warlock"
+        ]
+      },
+      "HONDA": {
+        "RIDGELINE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ODYSSEY": [
+          "EX/LX"
+        ],
+        "PASSPORT": [
+          "Sport"
+        ],
+        "INSIGHT": [
+          "EX/LX"
+        ]
+      },
+      "HYUNDAI": {
+        "VENUE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SUBARU": {
+        "LEGACY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "OUTBACK": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "IMPREZA": [
+          "Sedan / 5-Door",
+          "Sedan / 5-Door/Matches SPORT Trim"
+        ],
+        "ASCENT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "TESLA": {
+        "MODEL 3": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MODEL Y": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MAZDA": {
+        "3": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "6": [
+          "SPORT"
+        ],
+        "MIATA MX5": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX9": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX30": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX3": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "TOYOTA": {
+        "VENZA": [
+          "LE/XLE"
+        ],
+        "SIENNA": [
+          "LE/XLE"
+        ],
+        "COROLLA": [
+          "SE/XSE"
+        ],
+        "HIGHLANDER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "RAV4 PRIME": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "RAV4": [
+          "LE/XLE",
+          "Le/XLE",
+          "XSE Hybrid"
+        ],
+        "TACOMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TUNDRA": [
+          "CREWMAX SR5 / TRD PRO"
+        ]
+      },
+      "KIA": {
+        "STINGER": [
+          "GT"
+        ],
+        "SOUL": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SELTOS": [
+          "LX"
+        ],
+        "SEDONA": [
+          "L/LX"
+        ],
+        "K5": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "FORTE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CARNIVAL": [
+          "LX/EX"
+        ]
+      },
+      "BUICK": {
+        "REGAL SPORTBACK": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ENCORE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ENCORE GX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "GMC": {
+        "YUKON": [
+          "AT4 /  Denali / Premier / SLE / / SLT / ELEVATION"
+        ]
+      },
+      "VOLKSWAGEN": {
+        "TIGUAN": [
+          "S"
+        ],
+        "JETTA": [
+          "GLI"
+        ],
+        "ATLAS CROSS SPORT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ATLAS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "NISSAN": {
+        "MAXIMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "LEAF": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MURANO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ALTIMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ARMADA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TITAN": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "VERSA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ROGUE SPORT": [
+          "S/SV"
+        ],
+        "SENTRA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ROGUE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "2022": {
+      "FORD": {
+        "ECOSPORT": [
+          "SE"
+        ],
+        "BRONCO SPORT": [
+          "Base-Big Bend"
+        ],
+        "F-150": [
+          "XLT"
+        ],
+        "RANGER": [
+          "XLT"
+        ],
+        "EXPEDITION": [
+          "XLT / XLT MAX"
+        ],
+        "EDGE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MAVERICK": [
+          "XLT"
+        ],
+        "BRONCO": [
+          "BIGBENDPACKAGE",
+          "Badlands / Black Diamond"
+        ],
+        "F-250": [
+          "XLT"
+        ],
+        "TRANSIT CONNECT": [
+          "XLT"
+        ]
+      },
+      "DODGE": {
+        "CHALLENGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHARGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "Scat Pack / SRT"
+        ],
+        "DURANGO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHEVROLET": {
+        "TRAILBLAZER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TRAX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "BLAZER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SUBURBAN": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "BOLT": [
+          "EV / LT"
+        ],
+        "EQUINOX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CAMARO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TRAVERSE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TAHOE": [
+          "LS"
+        ]
+      },
+      "JEEP": {
+        "RENEGADE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHEROKEE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "GLADIATOR": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ],
+        "COMPASS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ],
+        "GRAND CHEROKEE L": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ],
+        "GRAND CHEROKEE WL": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHRYSLER": {
+        "PACIFICA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "VOYAGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MITSUBISHI": {
+        "OUTLANDER": [
+          "ES/SE"
+        ],
+        "OUTLANDER SPORT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "RAM": {
+        "2500": [
+          "POWER WAGON"
+        ],
+        "2500/3500": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "1500 DT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SUBARU": {
+        "WRX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "LEGACY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "OUTBACK": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "IMPREZA": [
+          "Sedan / 5-Door",
+          "Sedan / 5-Door/Matches SPORT Trim"
+        ],
+        "ASCENT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "HONDA": {
+        "RIDGELINE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ODYSSEY": [
+          "EX/LX"
+        ],
+        "PASSPORT": [
+          "Sport"
+        ],
+        "INSIGHT": [
+          "EX/LX"
+        ],
+        "CIVIC": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "HYUNDAI": {
+        "VENUE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SANTA CRUZ": [
+          "SE"
+        ]
+      },
+      "TESLA": {
+        "MODEL 3": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MODEL Y": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MAZDA": {
+        "3": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MIATA MX5": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX30": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "TOYOTA": {
+        "VENZA": [
+          "LE/XLE"
+        ],
+        "SIENNA": [
+          "LE/XLE"
+        ],
+        "GR86": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TUNDRA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "COROLLA": [
+          "SE/XSE"
+        ],
+        "HIGHLANDER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "RAV4 PRIME": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "RAV4": [
+          "LE/XLE",
+          "Le/XLE",
+          "XSE Hybrid"
+        ],
+        "COROLLA CROSS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TACOMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "KIA": {
+        "STINGER": [
+          "GT"
+        ],
+        "SOUL": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SELTOS": [
+          "LX"
+        ],
+        "K5": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "FORTE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CARNIVAL": [
+          "LX/EX"
+        ]
+      },
+      "BUICK": {
+        "ENCORE GX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "GMC": {
+        "YUKON": [
+          "AT4 /  Denali / Premier / SLE / / SLT / ELEVATION"
+        ]
+      },
+      "VOLKSWAGEN": {
+        "TIGUAN": [
+          "S"
+        ],
+        "JETTA": [
+          "GLI"
+        ],
+        "ATLAS CROSS SPORT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ATLAS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TAOS": [
+          "S"
+        ]
+      },
+      "NISSAN": {
+        "MAXIMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "LEAF": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MURANO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ALTIMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "FRONTIER": [
+          "S"
+        ],
+        "PATHFINDER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ARMADA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TITAN": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "VERSA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ROGUE SPORT": [
+          "S/SV"
+        ],
+        "SENTRA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ROGUE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "370 Z": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "400 Z": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "ACURA": {
+        "ANARCHY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "2023": {
+      "FORD": {
+        "BRONCO SPORT": [
+          "Base-Big Bend"
+        ],
+        "F-150": [
+          "XLT"
+        ],
+        "RANGER": [
+          "XLT"
+        ],
+        "EXPEDITION": [
+          "XLT / XLT MAX"
+        ],
+        "EDGE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MAVERICK": [
+          "XLT"
+        ],
+        "MUSTANG MACH-E": [
+          "GT"
+        ],
+        "BRONCO": [
+          "BIGBENDPACKAGE",
+          "Badlands / Black Diamond"
+        ],
+        "F-250": [
+          "XLT"
+        ]
+      },
+      "DODGE": {
+        "HORNET": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHALLENGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHARGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "Scat Pack / SRT"
+        ],
+        "DURANGO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHEVROLET": {
+        "TRAILBLAZER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "BLAZER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SUBURBAN": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "BOLT": [
+          "EV / LT"
+        ],
+        "EQUINOX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "COLORADO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CAMARO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TRAVERSE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TAHOE": [
+          "LS"
+        ],
+        "SILVERADO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "JEEP": {
+        "RENEGADE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "GLADIATOR": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ],
+        "COMPASS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ],
+        "GRAND CHEROKEE L": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ],
+        "GRAND CHEROKEE WL": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHRYSLER": {
+        "PACIFICA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "VOYAGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "HONDA": {
+        "PILOT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "RIDGELINE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ODYSSEY": [
+          "EX/LX"
+        ],
+        "PASSPORT": [
+          "Sport"
+        ],
+        "ACCORD": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CIVIC": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CRV": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MITSUBISHI": {
+        "OUTLANDER": [
+          "ES/SE"
+        ],
+        "OUTLANDER SPORT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "RAM": {
+        "2500": [
+          "POWER WAGON"
+        ],
+        "2500/3500": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "1500 DT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SUBARU": {
+        "WRX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "LEGACY": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "OUTBACK": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "IMPREZA": [
+          "Sedan / 5-Door",
+          "Sedan / 5-Door/Matches SPORT Trim"
+        ],
+        "ASCENT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "HYUNDAI": {
+        "VENUE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "PALISADE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SANTA CRUZ": [
+          "SE"
+        ]
+      },
+      "TESLA": {
+        "MODEL 3": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MODEL Y": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MAZDA": {
+        "3": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MIATA MX5": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX-50": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX50": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX5": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX30": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "TOYOTA": {
+        "VENZA": [
+          "LE/XLE"
+        ],
+        "SIENNA": [
+          "LE/XLE"
+        ],
+        "GR86": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TUNDRA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CROWN": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "XLE"
+        ],
+        "COROLLA": [
+          "SE/XSE"
+        ],
+        "HIGHLANDER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "RAV4 PRIME": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "RAV4": [
+          "LE/XLE",
+          "Le/XLE",
+          "XSE Hybrid"
+        ],
+        "COROLLA CROSS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "PRIUS PRIME": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "BZ4X": [
+          "XLE"
+        ],
+        "GRAND HIGHLANDER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "PRIUS": [
+          "LE"
+        ],
+        "SEQUOIA": [
+          "SR5"
+        ],
+        "TACOMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "KIA": {
+        "TELLURIDE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SOUL": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SELTOS": [
+          "LX"
+        ],
+        "K5": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "FORTE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CARNIVAL": [
+          "LX/EX"
+        ]
+      },
+      "BUICK": {
+        "ENCORE GX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "GMC": {
+        "YUKON": [
+          "AT4 /  Denali / Premier / SLE / / SLT / ELEVATION"
+        ],
+        "CANYON": [
+          "AT4 /  Denali / Premier / SLE / / SLT / ELEVATION",
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SIERRA": [
+          "1500/2500/3500"
+        ]
+      },
+      "VOLKSWAGEN": {
+        "TIGUAN": [
+          "S"
+        ],
+        "ID4": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "JETTA": [
+          "GLI"
+        ],
+        "ATLAS CROSS SPORT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TAOS": [
+          "S"
+        ],
+        "GOLF GTI": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "NISSAN": {
+        "LEAF": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MURANO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ALTIMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "FRONTIER": [
+          "S"
+        ],
+        "PATHFINDER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ARIYA": [
+          "Venture"
+        ],
+        "ARMADA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TITAN": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "VERSA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SENTRA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ROGUE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "POLARIS": {
+        "RAZOR": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "VOLVO": {
+        "XC40": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "XC60": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "2024": {
+      "FORD": {
+        "F-150": [
+          "XLT"
+        ],
+        "EXPEDITION": [
+          "XLT / XLT MAX"
+        ],
+        "ESCAPE": [
+          "ST Line/Platinum"
+        ],
+        "EDGE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MAVERICK": [
+          "XLT"
+        ],
+        "MUSTANG": [
+          "GT /  Ecoboost / Dark Horse"
+        ],
+        "MUSTANG MACH-E": [
+          "GT"
+        ],
+        "BRONCO": [
+          "BIGBENDPACKAGE",
+          "Badlands / Black Diamond"
+        ],
+        "F-250": [
+          "XLT"
+        ]
+      },
+      "DODGE": {
+        "HORNET": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHALLENGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "DURANGO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHEVROLET": {
+        "TRAILBLAZER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "BLAZER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SUBURBAN": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "EQUINOX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "COLORADO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CAMARO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TAHOE": [
+          "LS"
+        ],
+        "SILVERADO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "JEEP": {
+        "GLADIATOR": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ],
+        "COMPASS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ],
+        "GRAND CHEROKEE L": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ],
+        "WRANGLER 4XE": [
+          "Rubicon",
+          "Sahara"
+        ],
+        "WRANGLER XE": [
+          "Sahara"
+        ],
+        "WRANGLER JL": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "Rubicon",
+          "Sport, Sahara, Willys",
+          "Sports. Sahara"
+        ],
+        "GRAND CHEROKEE WL": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHRYSLER": {
+        "PACIFICA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "VOYAGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "HONDA": {
+        "PILOT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "PROLOGUE": [
+          "EX"
+        ],
+        "RIDGELINE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ODYSSEY": [
+          "EX/LX"
+        ],
+        "ACCORD": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "EX/Sport Hybrid"
+        ],
+        "CIVIC": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CRV": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MITSUBISHI": {
+        "OUTLANDER": [
+          "ES/SE"
+        ],
+        "OUTLANDER SPORT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "RAM": {
+        "2500": [
+          "POWER WAGON"
+        ],
+        "2500/3500": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "1500 DT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SUBARU": {
+        "WRX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SOLTERRA": [
+          "Solterra Premium"
+        ],
+        "OUTBACK": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "IMPREZA": [
+          "Sedan / 5-Door",
+          "Sedan / 5-Door/Matches SPORT Trim"
+        ],
+        "CROSSTREK": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "BRZ": [
+          "BRZ Premium"
+        ],
+        "ASCENT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "HYUNDAI": {
+        "VENUE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TUCSON": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SANTA FE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "PALISADE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SANTA CRUZ": [
+          "SE"
+        ],
+        "KONA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ELANTRA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "SE/SL"
+        ]
+      },
+      "TESLA": {
+        "MODEL Y": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CYBERTRUCK": [
+          "Base/Cyberbeast"
+        ]
+      },
+      "MAZDA": {
+        "3": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MIATA MX5": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX-50": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX5": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX30": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "TOYOTA": {
+        "SIENNA": [
+          "LE/XLE"
+        ],
+        "GR86": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TUNDRA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CROWN": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "XLE"
+        ],
+        "COROLLA": [
+          "SE/XSE"
+        ],
+        "HIGHLANDER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "RAV4 PRIME": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "RAV4": [
+          "LE/XLE",
+          "Le/XLE",
+          "XSE Hybrid"
+        ],
+        "COROLLA CROSS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "PRIUS PRIME": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "GRAND HIGHLANDER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "PRIUS": [
+          "LE"
+        ],
+        "SEQUOIA": [
+          "SR5"
+        ],
+        "COROLLA GR": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "LANDCRUISER": [
+          "1958 Hybrid"
+        ]
+      },
+      "KIA": {
+        "EV6": [
+          "LIGHT SR RWD"
+        ],
+        "TELLURIDE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SOUL": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SPORTAGE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SELTOS": [
+          "LX"
+        ],
+        "SORENTO": [
+          "LX/S"
+        ],
+        "NIRO": [
+          "LX Hybrid"
+        ],
+        "K5": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CARNIVAL": [
+          "LX/EX"
+        ]
+      },
+      "BUICK": {
+        "ENCORE GX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ENVISTA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "GMC": {
+        "YUKON": [
+          "AT4 /  Denali / Premier / SLE / / SLT / ELEVATION"
+        ],
+        "CANYON": [
+          "AT4 /  Denali / Premier / SLE / / SLT / ELEVATION",
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SIERRA": [
+          "1500/2500/3500"
+        ],
+        "ACADIA": [
+          "AT4 / SEL / SL  / SLE / SLT"
+        ]
+      },
+      "VOLKSWAGEN": {
+        "TIGUAN": [
+          "S"
+        ],
+        "TAOS": [
+          "S"
+        ]
+      },
+      "POLESTAR": {
+        "2": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "NISSAN": {
+        "LEAF": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MURANO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ALTIMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "FRONTIER": [
+          "S"
+        ],
+        "PATHFINDER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ARIYA": [
+          "Venture"
+        ],
+        "ARMADA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TITAN": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "VERSA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SENTRA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ROGUE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    },
+    "2025": {
+      "FORD": {
+        "F-150": [
+          "XLT"
+        ],
+        "EXPLORER": [
+          "Active ST Line"
+        ],
+        "ESCAPE": [
+          "ST Line/Platinum"
+        ],
+        "MAVERICK": [
+          "XLT"
+        ],
+        "MUSTANG": [
+          "GT /  Ecoboost / Dark Horse"
+        ],
+        "MUSTANG MACH-E": [
+          "GT"
+        ],
+        "BRONCO": [
+          "BIGBENDPACKAGE",
+          "Badlands / Black Diamond"
+        ],
+        "F-250": [
+          "XLT"
+        ]
+      },
+      "DODGE": {
+        "HORNET": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CHALLENGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "DURANGO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHEVROLET": {
+        "TRAILBLAZER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "BLAZER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SUBURBAN": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "COLORADO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TAHOE": [
+          "LS"
+        ],
+        "SILVERADO": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "JEEP": {
+        "GLADIATOR": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ],
+        "COMPASS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ],
+        "GRAND CHEROKEE L": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ],
+        "WRANGLER 4XE": [
+          "Rubicon",
+          "Sahara"
+        ],
+        "WRANGLER XE": [
+          "Sahara"
+        ],
+        "WRANGLER JL": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "Rubicon",
+          "Sport, Sahara, Willys",
+          "Sports. Sahara"
+        ],
+        "GRAND CHEROKEE WL": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "DON'T SEE MY OPTIONS"
+        ]
+      },
+      "CHRYSLER": {
+        "PACIFICA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "VOYAGER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "HONDA": {
+        "PILOT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ACCORD": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "EX/Sport Hybrid",
+          "Touring Hybrid"
+        ],
+        "PROLOGUE": [
+          "EX"
+        ],
+        "RIDGELINE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ODYSSEY": [
+          "EX/LX"
+        ],
+        "HRV": [
+          "EX-L"
+        ],
+        "CIVIC": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CRV": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MITSUBISHI": {
+        "OUTLANDER": [
+          "ES/SE"
+        ]
+      },
+      "RAM": {
+        "2500": [
+          "POWER WAGON"
+        ],
+        "2500/3500": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "1500 DT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "SUBARU": {
+        "WRX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "OUTBACK": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "IMPREZA": [
+          "Sedan / 5-Door",
+          "Sedan / 5-Door/Matches SPORT Trim"
+        ],
+        "FORESTER": [
+          "Base/Premium/Sport"
+        ],
+        "CROSSTREK": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ASCENT": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "HYUNDAI": {
+        "VENUE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TUCSON": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SANTA FE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "PALISADE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SANTA CRUZ": [
+          "SE"
+        ],
+        "KONA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ELANTRA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "SE/SL"
+        ]
+      },
+      "TESLA": {
+        "MODEL Y": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "MAZDA": {
+        "3": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "MIATA MX5": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX-50": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX5": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CX30": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "TOYOTA": {
+        "SIENNA": [
+          "LE/XLE"
+        ],
+        "GR86": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TUNDRA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CROWN": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS",
+          "XLE"
+        ],
+        "TACOMA": [
+          "SR5/TRD"
+        ],
+        "COROLLA": [
+          "SE/XSE"
+        ],
+        "HIGHLANDER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "RAV4 PRIME": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "RAV4": [
+          "LE/XLE",
+          "Le/XLE",
+          "XSE Hybrid"
+        ],
+        "COROLLA CROSS": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "PRIUS PRIME": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "GRAND HIGHLANDER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "PRIUS": [
+          "LE"
+        ],
+        "SEQUOIA": [
+          "SR5"
+        ],
+        "4RUNNER": [
+          "SR5/TRD"
+        ],
+        "CAMRY": [
+          "LE",
+          "SR5/TRD"
+        ]
+      },
+      "KIA": {
+        "EV6": [
+          "LIGHT SR RWD"
+        ],
+        "K4": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "TELLURIDE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SOUL": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SPORTAGE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SELTOS": [
+          "LX"
+        ],
+        "SORENTO": [
+          "LX/S"
+        ],
+        "NIRO": [
+          "LX Hybrid"
+        ],
+        "K5": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "CARNIVAL": [
+          "LX/EX"
+        ]
+      },
+      "BUICK": {
+        "ENCORE GX": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ENVISTA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "GMC": {
+        "YUKON": [
+          "AT4 /  Denali / Premier / SLE / / SLT / ELEVATION"
+        ],
+        "CANYON": [
+          "AT4 /  Denali / Premier / SLE / / SLT / ELEVATION",
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SIERRA": [
+          "1500/2500/3500"
+        ],
+        "ACADIA": [
+          "AT4 / SEL / SL  / SLE / SLT"
+        ],
+        "TERRAIN": [
+          "SL /  SLE / SLT"
+        ]
+      },
+      "VOLKSWAGEN": {
+        "TAOS": [
+          "S"
+        ]
+      },
+      "POLESTAR": {
+        "2": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      },
+      "NISSAN": {
+        "LEAF": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ALTIMA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "FRONTIER": [
+          "S"
+        ],
+        "PATHFINDER": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ARIYA": [
+          "Venture"
+        ],
+        "KICKS": [
+          "S/SV/SR"
+        ],
+        "ARMADA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "VERSA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "SENTRA": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ],
+        "ROGUE": [
+          "DON'T KNOW/DON'T SEE MY OPTIONS"
+        ]
+      }
+    }
+  }
+}
